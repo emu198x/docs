@@ -1,0 +1,22 @@
+--- a/spectrum.c
++++ b/spectrum.c
+@@ -51,0 +52 @@
++#include "z80/z80_macros.h"
+@@ -97,0 +99,6 @@
++  if( frames_since_reset == 1 ) {
++    fprintf( stderr, "FRAME_EVENT nominal=%u cpu_dispatch=%u raster_top_left=%u\n",
++             (unsigned)(last_tstates - machine_current->timings.tstates_per_frame),
++             (unsigned)tstates,
++             (unsigned)libspectrum_timings_top_left_pixel( machine_current->machine ) );
++  }
+@@ -286,0 +294,5 @@
++      if( PC >= 0xea60 && PC < 0xeaf6 && line == 0 && column <= 2 )
++        fprintf( stderr, "BUS frame=%u t=%u pc=%04x offset=%04x value=%02x\n",
++                 (unsigned)frames_since_reset, (unsigned)tstates, PC,
++                 display_line_start[line] + column,
++                 RAM[ memory_current_screen ][ display_line_start[line] + column ] );
+--- a/z80/z80_ops.c
++++ b/z80/z80_ops.c
+@@ -142,0 +143,2 @@
++    if( PC == 0x09f4 ) fprintf( stderr, "PR %u\n", (unsigned)A );
++
