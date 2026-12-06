@@ -15,6 +15,8 @@ Using the same two 128K ROMs and the `Float128k.tap` shipped in Spectron, Fuse 1
 | libspectrum raster top-left | 14362 |
 | First bitmap byte read by the tape probe ($80), frame 1411 | 14364 |
 
+As a phase control, I reran with Fuse's `--late-timings` option. The tape and the live bus read both moved to 14365, while the underlying libspectrum raster constant still printed 14362.
+
 Fuse's nominal event timestamp and its CPU dispatch timestamp are distinct. Its `top_left_pixel` is a raster coordinate. The tape prints the byte its timed IN sampled, which on Fuse lands two T-states later. The agreement at 14364 answers the question of whether Fuse can satisfy the ROM/tape probe with that raster origin. It gives no hardware pin measurement for choosing Emu198x's absolute `/INT` phase. [Emu198x #2518](https://github.com/emu198x/emu198x/issues/2518) remains open for that alignment.
 
 Apply the [existing null UI harness](2026-11-04-dizzy-128k-loading/fuse-null-observer.patch) and the [timing and ROM print observer](2026-12-06-spectrum128-ace-electron-probes/fuse-timing-observer.patch) to a disposable copy of Fuse 1.7.0. Build with libspectrum 1.6.0 and `--with-null-ui`. Use the [existing replay command](2026-11-04-dizzy-128k-loading/README.md#replay-fuse) with `DIZZY_FRAMES=1600`, the Float128K tape, and no `DIZZY_48BASIC`. PR records are decimal character bytes from ROM PC $09F4. The tape SHA-256 was `bb33aadc2cb354e2020768a0e8ce57a2b3383f64fee92dd7188c6d6c3214816f`.
