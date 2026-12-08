@@ -1,4 +1,4 @@
-# Creation-ordered Emu198x issue triage
+# Creation-ordered Emu198x issue triage, 27 October 2026
 
 Review the initial organisation-wide queue in batches of around 25. Compare
 issue bodies and latest scope comments with fixed main source, then record
@@ -47,15 +47,17 @@ as an uncalibrated presentation default. #261 remains open for actual file
 loading. The new bounded Einstein DSK probe promoted #277 to a bug: two malformed
 inputs panic and a missing sector payload is silently accepted.
 
-## Next bounded work
+## Follow-up identified on 27 October
 
-Address the confirmed bugs before broader features. #277 needs complete parser
-bounds/payload/geometry handling; agree any dependency migration first. Other
-small candidates include C64 MCP PRG startup #1858, CoCo firmware/text input
-#2134/#2135, native-UI audit scope #2137 and the source-backed A2000 prose
-correction #2147. Larger timing/schema/host work retains its explicit design and
-evidence gates. Family extraction #1999 waits for the measured shell-stability
-window (starting no earlier than 27 October) and publication prerequisites.
+The sweep identified the malformed Einstein DSK handling in #277 as the
+first parser fix to tackle. It also surfaced C64 MCP PRG startup (#1858),
+CoCo firmware and Dragon/CoCo text input (#2134 and #2135), the native UI
+audit (#2137), and the A2000 Agnus correction (#2147). Family extraction
+(#1999) still needed a measured shell-stability window and publication
+prerequisites at the time.
 
-This is a dated triage record, not an all-system usability or hardware-accuracy
-claim. Findings remain in [draft docs PR #137](https://github.com/emu198x/docs/pull/137) for editing. The [final positive state read and finite-queue reconciliation](2026-10-27-issue-triage-final-states.json) are retained beside this index.
+The [final issue-state snapshot](2026-10-27-issue-triage-final-states.json)
+records the result at 18:17 UTC on 27 October. See
+[open issues](https://github.com/emu198x/emu198x/issues?q=is%3Aissue+is%3Aopen)
+for current state and [system usability and evidence](../status/current-system-usability.md)
+for current qualification.
