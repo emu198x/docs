@@ -5,7 +5,7 @@ title: "plan: Commodore VIC-20 to 100% — VIC-I video/audio depth, media loadin
 type: plan
 date: 2026-06-09
 system: docs/systems/commodore/vic-20.md
-basis: code-grounded survey of the VIC-20 crates + chip crates (mos-vic-i, mos-via-6522) with live test runs, cross-checked against reference/by-system/commodore-vic20/, 2026-06-09
+basis: code-grounded survey of the VIC-20 crates + chip crates (mos-vic-i, mos-via-6522) with live test runs, cross-checked against the *VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st edition, 6th printing), 2026-06-09
 ---
 
 # Commodore VIC-20 — road to 100%
@@ -26,7 +26,7 @@ tail), the VIC-20's headline is that its single most important chip — the MOS
 (`crates/mos-vic-i/src/lib.rs:11` "audio is stubbed"; `:115-154` renders only the
 hi-res text grid). The reference catalogues multicolour cells, 8×16 characters,
 programmable columns/rows, a movable screen origin, reverse mode, and a live raster
-register (`reference/by-system/commodore-vic20/vic20-reference.md:265-373`) — none
+register (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st edition, 6th printing), VIC chip register map) — none
 of which the chip implements.
 
 What *is* done is genuinely done and at-or-near ceiling for its scope:
@@ -78,7 +78,7 @@ The current renderer (`crates/mos-vic-i/src/lib.rs:115-154`) hardwires the displ
 of main RAM (`machine-commodore-vic-20/src/lib.rs:168-181`), colour RAM hardwired
 to `$9400`, a fixed border thickness, and only the plain hi-res text path. The
 reference shows the registers that drive nearly all of this
-(`reference/by-system/commodore-vic20/vic20-reference.md:265-373`).
+(*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st edition, 6th printing), VIC chip register map).
 
 | Item | Effort | Notes |
 |------|--------|-------|
@@ -169,6 +169,6 @@ Doc-drift corrected:
 - Runtime: `crates/runtime-commodore-vic-20/src/runtime.rs` (`load_media` no-op `:303-307`, `autoload_prg` `:177-208`, empty audio `:342-348`), `src/profiles.rs` (cartridge-only media slot `:70-76`), `src/input.rs`.
 - CLI / scripting: `crates/emu198x-commodore-vic-20/src/script.rs` (`--prg`/`--prg-sys` `:128-129,224-233`).
 - Tests: `crates/machine-commodore-vic-20/tests/{rom_boot,keyboard_type,joystick_probe}.rs` (all `#[ignore]`, ROM-gated); 11 machine unit tests + 14 VIA + 3 runtime pass; **0** `mos-vic-i` tests.
-- Reference: `reference/by-system/commodore-vic20/vic20-reference.md` (register map `:265-373`, memory map `:90,162-194`), `vic-20-programmers-reference-guide-1st-edition-6th-printing.md`; `emulators/vic20/VIC20_MiSTer/` + `emulators/c64/vice-3.10/` (VICE covers VIC-20).
+- Reference: *VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st edition, 6th printing) for the register map and memory map; `emulators/vic20/VIC20_MiSTer/` + `emulators/c64/vice-3.10/` (VICE covers VIC-20).
 - Status: `docs/status/outstanding-work.md:582-634`, `docs/status/current-system-usability.md:76`, `docs/status/drivability-assessment.md:351-356`.
 

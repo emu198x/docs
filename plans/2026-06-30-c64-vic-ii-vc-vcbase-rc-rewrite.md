@@ -47,15 +47,18 @@ raster trick wrong.
   The canonical per-phase (Phi1/Phi2) PAL schedule. All other emulators
   (VirtualC64, Frodo, Hoxs64) validate against this. NTSC table follows at
   `:272-403`.
-- **Repo reference distillation** — `reference/by-topic/vic-ii/vic-ii-reference.md`:
-  badline cycle effect (`:436-455`), cycle-by-cycle PAL table (`:479-540`).
-  Agrees with VICE.
+- **Repo reference distillation** — the project's VIC-II reference
+  notes (unpublished), drawn from the *MOS 6567 VIC-II Preliminary Datasheet* (MOS
+  Technology) and Christian Bauer's *The MOS 6567/6569 Video Controller (VIC-II)
+  and its application in the Commodore 64* (1996): badline cycle effect,
+  cycle-by-cycle PAL table. Agrees with VICE.
 - **VC/VCBASE/RC/VMLI pseudo-code** — Christian Bauer's *vic-ii.txt* §3.7.2.
   **Not reproduced verbatim in-repo** (the distillation references it but does
   not encode the algorithm); Increment 2 transcribes it from Bauer with the
   per-cycle update flags cross-checked against VICE's `UpdateVc` (Phi2 cyc 14),
   `UpdateRc` (Phi2 cyc 58), `UpdateMcBase` (Phi2 cyc 16) markers.
-- **Synthesis** — `syntheses/commodore-c64/vic-ii-rendering-and-badlines.md`.
+- **Synthesis** — the project's VIC-II rendering and badlines note (unpublished), built on the
+  *MOS 6567 VIC-II Preliminary Datasheet* (MOS Technology).
 
 ## Cycle-numbering note (load-bearing)
 

@@ -10,7 +10,7 @@ pointer advancement, the one-CCK pending stage, serializer/output phases and
 snapshot schema. Sprite DMA is a separate follow-up.
 
 1. Record the exact software observations and source-selection tables in
-   `198x/reference/by-system/commodore-amiga/2026-neutral-video-output-phase-observations.md`.
+   the project's own measurements (unpublished).
    Check the registered reference code and any available primary specification.
 2. Add a failing granted-fetch regression to
    `crates/common-commodore-amiga/src/denise.rs`: all four FMODE modes, all even

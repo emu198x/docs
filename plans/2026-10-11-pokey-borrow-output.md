@@ -25,7 +25,8 @@ designing new saved stages.
 
 Exact files: the adjacent `2026-10-11-pokey-borrow-output/` directory, reusing
 the scaffold and extraction conventions in `2026-10-11-pokey-filter-timing/`.
-Primary note: `reference/by-system/atari-8bit/pokey-borrow-output.md`.
+Primary source: Avery Lee, *Altirra Hardware Reference Manual*, pp. 105–106 and 108
+<https://www.virtualdub.org/altirra.html>; the project's own notes are unpublished.
 No production correction in this reference experiment.
 
 ## Result

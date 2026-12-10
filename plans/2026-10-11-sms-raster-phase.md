@@ -13,7 +13,7 @@ per-T-state Emu198x traces, reference I/O traces and a failing chip probe.
 `SHA256SUMS` covers every retained evidence file.
 
 The primary observation record is
-`198x/reference/by-topic/vdp-sms/2026-raster-phase-observations.md`.
+the project's own measurements (unpublished).
 It distinguishes original hardware measurements from MAME source inspection
 and live Genesis Plus GX results. In particular, MAME's SMS HINT position is
 one pixel later than the published original-NTSC-SMS measurement. Choosing

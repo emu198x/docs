@@ -30,9 +30,8 @@ four mismatches, and an independent LCD-pin capture rules out GateBoy's
 framebuffer capture as the cause of its different answer. No PPU behaviour,
 expected image, regression threshold or snapshot schema changed.
 
-Primary observations and source links are recorded in the umbrella reference
-library at `reference/by-system/nintendo-gameboy/2026-mealybug-lcd-boundary-observations.md`,
-commit `2bb31553`. The software survey and reproducer sources are in
+Primary observations and source links are recorded in the project's own
+measurements (unpublished), umbrella commit `2bb31553`. The software survey and reproducer sources are in
 [the evidence directory](2026-10-11-game-boy-mealybug-residual-evidence/README.md).
 
 | Model / capture | Exact CPU-B-selected ROMs | BG_EN differing pixels |

@@ -8,8 +8,8 @@ untouched, so enabling the filter can expose a stale bit.
 The Altirra Hardware Reference Manual p108 states the forced-high latch rule.
 The pinned `pokeyrenderer.cpp` AUDCTL handler sets bits `$10`/`$20` when their
 filters are disabled; enabling preserves them. Its reset state also has both
-filter bits high. Source identities and provenance are in the umbrella note
-`reference/by-system/atari-8bit/pokey-output-polarity.md`.
+filter bits high. Source identities and provenance are in the project's own notes
+(unpublished).
 
 ## Bounded correction
 

@@ -16,7 +16,7 @@ the hardware's documented 64-step volume duty cycle.
    startup and filter behavior. Check sample gating and whole-cycle duty,
    exact inventory, and rejection of empty/corrupted output.
 3. Record evidence in
-   `reference/by-system/commodore-amiga/2026-paula-volume-output-observations.md`
+   the project's own measurements (unpublished)
    through the isolated reference worktree, then cite it from the existing
    Paula decision. Keep physical-hardware evidence distinct from reference
    implementations and synthetic counter alignment.

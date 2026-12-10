@@ -65,8 +65,10 @@ machine and runtime suites report 197 passes, zero failures and 135 ignored
 tests. Affected all-target Clippy and workspace formatting pass. Exact-head CI and merge verification passed. The unrelated
 inspection-mirroring correction merged in source PR #1732; this change is rebased on that verified main.
 
-The format-author fact is recorded in the primary library at
-`reference/by-system/nintendo-nes/ines-trainer-loading.md`, umbrella commit
+The format-author fact is recorded in the project's own notes (unpublished), which
+cite Marat Fayzullin, *Nintendo Entertainment System Architecture*, version 2.6
+(24 January 2005), section ".NES File Format"
+<https://fms.komkon.org/EMUL8/NES.html>; umbrella commit
 `211e0cdc` (local, not pushed). See [the evidence bundle](2026-10-11-nes-trainer-evidence/README.md).
 
 

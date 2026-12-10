@@ -27,7 +27,7 @@ accuracy campaign, using the existing stages and reference producers.
    missing. Diagnose each additional issue before its own bounded correction.
 
 Primary observations go to
-`reference/by-system/commodore-amiga/2026-ecs-colour-blanking-observations.md`.
+the project's own measurements (unpublished).
 Diagnostics and validation go under
 `test-data/commodore/amiga/ecs-output-phase/ecs-colour-blanking/`.
 

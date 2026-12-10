@@ -30,7 +30,7 @@ VIA stops its counter at zero by clearing `t2_running`.
 ## Evidence and result
 
 The shared reference source is
-`reference/by-topic/via-6522/mos-6522-preliminary-nov-1977/mos-6522-preliminary-nov-1977.md`,
+the *MCS6522 Versatile Interface Adapter* Preliminary Data Sheet (MOS Technology, November 1977),
 sections **Timer 2 Interval Timer Mode** and **Timer 2 Pulse Counting Mode**.
 Both describe continued decrementing after the first timeout and require a
 T2C-H write to allow another interrupt. The implementation precedent is

@@ -35,7 +35,8 @@ depends on this earlier stage being correct.
    Clippy, formatting and test hygiene before committing.
 
 Primary observations go first to
-`reference/by-system/atari-8bit/pokey-noise-sampling.md`. Own capture code and
+the project's own measurements (unpublished); the source is Avery Lee, *Altirra Hardware Reference Manual*, pp. 106–107
+<https://www.virtualdub.org/altirra.html>. Own capture code and
 bounded results go beside this plan; observed vectors and Rust tests belong
 in `crates/atari-pokey/`.
 

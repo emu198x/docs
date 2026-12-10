@@ -53,7 +53,7 @@ The [evidence folder](2026-10-11-atari5200-controller-evidence/README.md)
 contains **420 original-guest captures, 222 mismatches**, and **2,048 compiled
 reference scan cases with zero mismatches**. A deliberate debounce defect
 makes 120 reference cases fail. The shared primary note is
-`198x/reference/by-system/atari-5200/2026-controller-routing-observations.md`.
+the project's own measurements (unpublished), citing Atari, Inc., *CX5200 Field Service Manual*, Rev. 4, July 1983.
 It distinguishes Atari's circuit drawings from Avery Lee's hardware research
 and implementation precedent.
 

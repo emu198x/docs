@@ -163,5 +163,5 @@ one direction and should be corrected:
 - Runtime / models / `.sav` / CGB-deferred: `crates/runtime-nintendo-game-boy/src/{profiles,runtime}.rs`; system harness `crates/runtime-nintendo-game-boy/tests/phase2_verification.rs`.
 - Status docs to correct: `docs/status/outstanding-work.md:113-130`, `knowledge/systems/nintendo-game-boy/overview.md`.
 - Test corpora (all present): `assets/test-suites/gameboy/{blargg,mooneye-test-suite,dmg-acid2,mealybug-tearoom,v1,v2}`.
-- Reference: SameBoy (`emulators/gameboy/SameBoy`), Pan Docs; `reference/by-system/nintendo-gameboy`.
+- Reference: SameBoy (`emulators/gameboy/SameBoy`), Pan Docs; *Game Boy Programming Manual*, Version 1.1 (Nintendo, 2000).
 
