@@ -126,7 +126,7 @@ one direction and should be corrected:
 
 - **"APU not yet ledgered" is wrong** — blargg `dmg_sound` all 12 sub-tests pass
   live (`blargg_dmg_sound_suite_passes`). The APU is ledgered and at the DMG ceiling.
-- The knowledge overview (`knowledge/systems/nintendo-game-boy/overview.md`) and
+- The knowledge overview (the project's local working note on the Game Boy, since retired) and
   usability doc correctly describe the DMG core as through the Phase-2 gate; no
   correction needed there, but the lib-unit-test count drifted (doc says 92; live
   run is **99 CPU units + 14 common + 14 format + 22 machine + 88 APU + 26 MBC +
@@ -161,7 +161,7 @@ one direction and should be corrected:
 - Cartridge format + cart-type gaps: `crates/format-nintendo-game-boy-cartridge/src/lib.rs` (ROM+RAM `:205-211`, rejected mappers `:268-289`).
 - MBCs (RTC advance gap; MBC1M): `crates/nintendo-game-boy-mbc/src/{mbc1,mbc2,mbc3,mbc5}.rs` (RTC `mbc3.rs:14`).
 - Runtime / models / `.sav` / CGB-deferred: `crates/runtime-nintendo-game-boy/src/{profiles,runtime}.rs`; system harness `crates/runtime-nintendo-game-boy/tests/phase2_verification.rs`.
-- Status docs to correct: `docs/status/outstanding-work.md:113-130`, `knowledge/systems/nintendo-game-boy/overview.md`.
+- Status docs to correct: `docs/status/outstanding-work.md:113-130`, the project's local working note on the Game Boy (since retired).
 - Test corpora (all present): `assets/test-suites/gameboy/{blargg,mooneye-test-suite,dmg-acid2,mealybug-tearoom,v1,v2}`.
 - Reference: SameBoy (`emulators/gameboy/SameBoy`), Pan Docs; *Game Boy Programming Manual*, Version 1.1 (Nintendo, 2000).
 

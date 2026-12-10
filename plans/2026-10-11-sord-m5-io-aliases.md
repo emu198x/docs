@@ -29,7 +29,7 @@ is needed: use the complete existing device blocks in the decoder.
 3. Correct the read/write masks in `crates/machine-sord-m5/src/lib.rs`.
    Replace the stale keyboard and I/O module documentation; describe the
    existing cadence and remove unsupported firmware-handler addresses.
-4. Add current `knowledge/systems/sord-m5/overview.md`, citing the primary
+4. Add a current Sord M5 note to the project's local working notes (since retired), citing the primary
    library, and catalogue it in `knowledge/index.md` / `log.md`. Capture
    these ignored notes through the umbrella's private-knowledge manifest.
 5. Run machine/runtime tests, all-target Clippy and formatting. Publish
@@ -48,7 +48,7 @@ original guests prove the observed Emu198x defect and correction.
 
 Primary pages are inspected and captured as reviewed notes/provenance in private
 umbrella commit `8915745c` (local, not pushed). The codebase-tied overview lives
-at `knowledge/systems/sord-m5/overview.md`, following the current wiki schema's
+in the project's local working notes (since retired), following the current wiki schema's
 per-system-directory convention. The private recovery manifest captures it;
 its index/log entries are saved without including unrelated working-note edits.
 

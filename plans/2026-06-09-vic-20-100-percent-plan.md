@@ -84,16 +84,16 @@ reference shows the registers that drive nearly all of this
 |------|--------|-------|
 | **Register-driven screen + colour-RAM base** | **M** | `$9005` bits 4-7 + `$9002` bit 7 select the screen-matrix address; `$9002` bit 7 also selects colour-RAM base ($9400 vs $9600). Today `screen_base` is computed with hand-tuned shifts (`mos-vic-i/src/lib.rs:122-123`) but the machine then **ignores it** and reads through a fixed `$1000-$1FFF` mirror (`machine/src/lib.rs:170-173`); colour RAM is hardwired to `$9400` (`:174`). Programs that relocate the screen render garbage. |
 | **Programmable columns / rows / char height** | **M** | `$9002` bits 0-6 = columns, `$9003` bits 4-6 = rows, `$9003` bit 0 = 8×8 vs 8×16. All hardwired to 22/23/8×8 (`mos-vic-i/src/lib.rs:115-119,125`). |
-| **Screen origin ($9000/$9001)** | **S–M** | Horizontal origin (`$9000` bits 0-6) and vertical origin (`$9001`, in 2-line units) move the active region; demos scroll the whole display this way (`vic20-reference.md:261`). Currently the active region is fixed at `visible_y_start = 28` (`mos-vic-i/src/lib.rs:102`). |
-| **Reverse mode ($900F bit 3)** | **S** | When bit 3 is 0 all characters display inverted (`vic20-reference.md:353`). Not modelled — `render` always treats bit=1 as foreground (`mos-vic-i/src/lib.rs:144-145`). |
-| **Multicolour character mode** | **M** | Colour-RAM bit 3 set → bitmap bits read in pairs selecting bg / border / char / aux colour (`vic20-reference.md:355-368`). Not modelled at all. A large fraction of VIC-20 games are multicolour. |
+| **Screen origin ($9000/$9001)** | **S–M** | Horizontal origin (`$9000` bits 0-6) and vertical origin (`$9001`, in 2-line units) move the active region; demos scroll the whole display this way (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.)). Currently the active region is fixed at `visible_y_start = 28` (`mos-vic-i/src/lib.rs:102`). |
+| **Reverse mode ($900F bit 3)** | **S** | When bit 3 is 0 all characters display inverted (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.)). Not modelled — `render` always treats bit=1 as foreground (`mos-vic-i/src/lib.rs:144-145`). |
+| **Multicolour character mode** | **M** | Colour-RAM bit 3 set → bitmap bits read in pairs selecting bg / border / char / aux colour (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.)). Not modelled at all. A large fraction of VIC-20 games are multicolour. |
 | **Background / aux colour wiring** | **S** | Background is `$900F` bits 4-7 (handled, `mos-vic-i/src/lib.rs:136`); aux colour `$900E` bits 4-7 (for multicolour) is unread. |
 
 ## Bucket 2 — VIC-I timing / faithful frame (B; ~3–5 weeks)
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **Live raster register ($9004 + $9003 bit 7)** | **M** | `$9004` should return the live TV raster ÷ 2; the VIC has no raster IRQ so beam-racing code polls it (`vic20-reference.md:138,275`). Today `read` returns the stored register byte (`mos-vic-i/src/lib.rs:68-71`) — reading `$9004` gives whatever was last written, not the beam position. |
+| **Live raster register ($9004 + $9003 bit 7)** | **M** | `$9004` should return the live TV raster ÷ 2; the VIC has no raster IRQ so beam-racing code polls it (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.)). Today `read` returns the stored register byte (`mos-vic-i/src/lib.rs:68-71`) — reading `$9004` gives whatever was last written, not the beam position. |
 | **Per-cycle VIC fetch + exact geometry** | **L** | The tick model advances `pixel_x`/`scanline` and renders a whole character column's 8 pixels in one tick (`mos-vic-i/src/lib.rs:87-154`) rather than streaming per dot. Exact PAL (312×71) vs NTSC (261×65) borders and active placement need grounding against VICE; the current border thickness is an admitted approximation (`mos-vic-i/src/lib.rs:17-25`). |
 | **Mid-frame register changes** | **S–M** | Border colour is latched once per frame (`mos-vic-i/src/lib.rs:108-113` — "Mid-frame border-colour changes affect the next frame — v1 simplification"); raster splits need per-line evaluation. |
 | **VIC-I oracle harness** | **M** | A per-frame/per-line comparator against VICE so the video build-out is provable. Build alongside the rewrite, not after. There are **zero** tests in `mos-vic-i` today (`cargo test -p mos-vic-i` → 0 tests). |
@@ -106,8 +106,8 @@ has no oscillator state (`mos-vic-i/src/lib.rs` has only `regs`, no audio fields
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **3 tone generators ($900A-$900C)** | **M** | Three square-wave voices at different octaves, each a 7-bit frequency register (`vic20-reference.md:265-286` register map). The core of VIC-20 sound. |
-| **Noise generator ($900D) + master volume ($900E bits 0-3)** | **M** | LFSR noise channel + 4-bit master volume gating the mix (`vic20-reference.md:285`). |
+| **3 tone generators ($900A-$900C)** | **M** | Three square-wave voices at different octaves, each a 7-bit frequency register (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.), register map). The core of VIC-20 sound. |
+| **Noise generator ($900D) + master volume ($900E bits 0-3)** | **M** | LFSR noise channel + 4-bit master volume gating the mix (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.)). |
 | **Host audio routing** | **S** | Wire the VIC's sample output into the runtime's `AudioPacket` instead of the empty slice (`runtime.rs:343-348`). |
 | **Pitch-table / mix fidelity to a reference** | **S–M** | Ground the oscillator divider math + mixing against VICE so it sounds right, not just present. |
 
@@ -115,7 +115,7 @@ has no oscillator state (`mos-vic-i/src/lib.rs` has only `regs`, no audio fields
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **Cartridge (.crt / raw BLK) loading** | **M** | The single biggest "runs real software" gap: BLK5 (`$A000-$BFFF`) always reads open bus (`machine/src/lib.rs:256`) and `load_media` is a no-op (`runtime.rs:303-307`). Need a format crate (none exists — no `format-commodore-vic-20-*` in the workspace) parsing the standard VIC-20 cart layout (BLK1/2/3/5 + autostart `$A000` `CBM` signature, `vic20-reference.md:142,170`) and a machine API to map cart ROM into the right blocks. **Tier-A priority** — without it cart-only games don't run at all. |
+| **Cartridge (.crt / raw BLK) loading** | **M** | The single biggest "runs real software" gap: BLK5 (`$A000-$BFFF`) always reads open bus (`machine/src/lib.rs:256`) and `load_media` is a no-op (`runtime.rs:303-307`). Need a format crate (none exists — no `format-commodore-vic-20-*` in the workspace) parsing the standard VIC-20 cart layout (BLK1/2/3/5 + autostart `$A000` `CBM` signature, *VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.)) and a machine API to map cart ROM into the right blocks. **Tier-A priority** — without it cart-only games don't run at all. |
 | **PRG load completion** | **S** | `autoload_prg` exists at the runtime (`runtime.rs:177-208`) and the CLI exposes `--prg`/`--prg-sys` (`script.rs:128-129,224-233`), but `load_media` ignores a real `MediaSet`. Wire `.prg` through the standard media path + auto-pick RAM expansion to match the load address (the `$1201`/+8K coupling the code already documents at `runtime.rs:170-172`). |
 | **TAP / T64 cassette** | **M** | No tape path; `media_slots` declares only a Cartridge slot (`profiles.rs:70-76`). Datasette LOAD (and later SAVE) via the C64's TAP/T64 format crates (`format-commodore-c64-{tap,t64}` exist) adapted for VIC-20 KERNAL timing. |
 | **D64 + 1541 reuse** | **M–L** | Reuse the real `machine-commodore-1541` over IEC for disk software; needs the VIC-20's serial IEC lines wired to the VIA (the C64 already drives a 1541). |
@@ -129,7 +129,7 @@ Doc-drift corrected:
 1. **Stale module doc in the machine crate.** `machine-commodore-vic-20/src/lib.rs:22`
    still says "8 KB BASIC at `$A000`" in the header comment — directly
    contradicting the actual map (`:257` BASIC at `$C000-$DFFF`), the reference
-   (`vic20-reference.md:90,171`), and the in-file comment at `:253-255` that
+   (*VIC-20 Programmer's Reference Guide* (Commodore / Howard W. Sams, 1st ed.)), and the in-file comment at `:253-255` that
    *explicitly* corrects the C64-mirror bug. The header should say BASIC at `$C000`.
 2. **outstanding-work.md overstates the `.prg` gap.** It lists "A — `.prg` / `.tap`
    load not implemented" (`docs/status/outstanding-work.md:631`), but PRG autoload
