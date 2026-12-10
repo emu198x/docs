@@ -74,7 +74,7 @@ committed. Source/driver/capture hashes and deliberate-fault results are in
 `summary.json`. The observed values come from the same original methods used
 by the preceding captures; only the supplied driver and verifier are extended.
 
-Primary observations are in `reference/by-system/atari-8bit/pokey-linked-reset.md`.
+Primary observations are in the project's own measurements (unpublished).
 Source and hardware account: [Altirra's author](https://www.virtualdub.org/altirra.html),
 *Hardware Reference Manual*, pp. 105–110. Same-author agreement is not independent
 hardware measurement. Coincident write ordering is supplied, not measured from

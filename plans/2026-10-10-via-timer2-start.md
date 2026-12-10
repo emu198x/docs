@@ -31,7 +31,7 @@ IEC-drive board. Runtime versions currently are VIC-20 7, PET 3, Atom 2,
 and C64 18; confirm BBC/Oric and all snapshot paths before proposing changes.
 The frozen Oldest VIA has an earlier direct timer implementation and is
 reference-only. Primary sources are the MOS preliminary 6522 datasheet
-(November 1977) and the family `reference/by-topic/via-6522/` reference.
+(November 1977) and the project's 6522 reference notes (unpublished).
 
 Local disk space is about 5 GB free. Reuse existing build artifacts and inspect
 actual build failures; do not disable tests or remove unrelated artifacts.

@@ -22,7 +22,7 @@ already represents its six propagation clocks in the same retained counter.
 
 Exact source files: `crates/atari-pokey/src/lib.rs` and focused timer tests in
 `crates/atari-pokey/tests/`. Evidence lives in the adjacent plan directory;
-primary observations go to `reference/by-system/atari-8bit/pokey-timer-period.md`.
+primary observations go to the project's own measurements (unpublished).
 
 ## Result
 

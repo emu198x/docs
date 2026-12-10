@@ -44,7 +44,7 @@ reused checkpoint 1 after deletion, but the script assigned the save command
 to checkpoint 2. It reached the cycle limit without producing a measurement;
 the corrected script and verified captures are retained here.
 
-The private primary observation note is
-`198x/reference/by-system/commodore-vic20/2026-open-bus-measurement-observations.md`.
+The primary observation note is the project's own observations of
+Daniel Kahlin's hardware dumps (unpublished).
 Its provenance is the staged upstream README, not a new physical experiment.
 `sha256.json` covers the retained evidence files.

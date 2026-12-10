@@ -88,7 +88,7 @@ condition”. Amend it to distinguish a DMA-off edge from a real playback stop:
 “DMA mode changes preserve the active byte pipeline and its scheduled sampling
 phase. A DMA-off edge does not discard a held loop condition or an issued IRQ;
 consume the held condition at its eligible DMA transition.” The user approved this record amendment and stage/schema change. Primary evidence is recorded first in
-`reference/by-system/commodore-amiga/2026-paula-dma-handover-observations.md`.
+the project's own measurements (unpublished).
 
 Alternative: fix only enabling during manual playback using existing fields,
 and defer DMA-off continuation. That can close the agreed enable-only cases

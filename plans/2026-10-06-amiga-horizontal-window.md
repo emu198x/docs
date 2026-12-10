@@ -56,7 +56,7 @@ The native gate ignores horizontal DIWHIGH and samples Agnus's immediate
 DIW mirrors. The reference retains separate Denise registers in its normal
 RGA stage, then compares horizontal limits at output-sample granularity.
 The primary observations are in
-`198x/reference/by-system/commodore-amiga/2026-horizontal-window-observations.md`.
+the project's own measurements (unpublished).
 
 Recommended bounded design:
 

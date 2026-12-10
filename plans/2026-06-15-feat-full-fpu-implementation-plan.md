@@ -57,11 +57,11 @@ softfloat onto our existing Rust `floatx80` port** — the same proven
 ## Source-of-truth hierarchy
 
 1. This plan (for sequencing and scope).
-2. **MC68881/MC68882 User's Manual** — `reference/by-topic/fpu-68881/mc68881um.txt`
+2. **MC68881/MC68882 User's Manual** — Motorola, *MC68881/MC68882 Floating-Point Coprocessor User's Manual*
    (1.4 MB, Docling-extracted). The primary datasheet: instruction semantics,
    FPCR/FPSR layout, exception model, packed-decimal, coprocessor protocol,
    state frames, accuracy bounds, cycle counts.
-3. **Synthesis** — `syntheses/commodore-amiga/amiga-fpu-68881-reference.md`
+3. **Synthesis** — the project's Amiga FPU reference notes (unpublished)
    (distilled, cited to the UM by section).
 4. **Reference algorithm for transcendentals** — the **Motorola 68040 FPSP**
    (Floating-Point Software Package), to be vendored (Section 3.3). The UM

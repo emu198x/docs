@@ -58,8 +58,8 @@ pre-BIOS snapshots (#2186) remain separate; no snapshot schema change is include
    `docs/status/{current-system-usability,outstanding-work}.md`; verify fleet
    catalogue and routes under `crates/emu198x-fleet-web/`.
 6. Audit current profile and knowledge wording against the primary library.
-   Corrections to hardware facts go first to umbrella `reference/by-system/`
-   in their owning repository. Distinguish primary chip/board evidence from
+   Corrections to hardware facts go first to the umbrella's reference library
+   in its owning repository. Distinguish primary chip/board evidence from
    MAME configuration precedent. Remove stale emulator-design advice from
    hardware references where it contradicts the adopted board boundary.
 

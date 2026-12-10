@@ -29,8 +29,7 @@ Source commit `be281cdc426a9337e320e624d9332262cbac3f18` changes:
 The local-only knowledge overview at the primary source checkout,
 `knowledge/systems/nintendo-game-boy/overview.md`, also records the new results.
 The durable published copy is the test-data ledger. The primary observation
-record lives in the umbrella reference library at
-`reference/by-topic/cpu-sm83/2026-blargg-oam-interrupt-observations.md`.
+record is the project's own measurements (unpublished).
 
 ## Reproduced reporting fault
 

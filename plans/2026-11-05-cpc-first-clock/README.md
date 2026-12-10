@@ -40,9 +40,7 @@ the next free phase. Both cores keep the same machine cadence.
 
 - Zilog's held *Z80 CPU User Manual*, UM008011-0816, printed pp. 7 and 10,
   specifies falling-edge memory WAIT sampling and I/O sampling during the
-  automatically inserted wait state (Figure 7). The plain-text source and
-  provenance are `reference/by-topic/cpu-z80/zilog-z80-cpu-user-manual.*`
-  in the umbrella. This is the held late Zilog printing, not period silicon
+  automatically inserted wait state (Figure 7). This is the held late Zilog printing, not period silicon
   measurement.
 - The held CPC464 firmware guide, printed p. 1.2, describes memory-cycle
   synchronization and stretching to the microsecond grid. It does not

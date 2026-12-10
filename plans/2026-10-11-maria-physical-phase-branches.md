@@ -81,8 +81,7 @@ Unknown analogue clock behaviour and production revision remain explicit.
 
 ## Reproduction
 
-Primary evidence is recorded first in the umbrella's
-`reference/by-system/atari-7800/gcc-maria-layout-evidence.md`. The input is the
+Primary evidence is recorded first in the project's own notes on the GCC MARIA layout archive (unpublished). The input is the
 pinned [GCC layout archive](https://7800.8bitdev.org/images/0/06/GCC_MARIA_Chip_Layout_and_Netlist_Artifacts.zip),
 SHA-256 `849e215c71d13c17ec813f97a23b2078469c4b1e14a36dcd5a9ccf72b5360a48`.
 The adjacent `summary.json` retains source hashes, selected port relationships,

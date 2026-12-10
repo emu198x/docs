@@ -82,4 +82,4 @@ reproduces all six cartridges byte-for-byte after formatting. Ruff passes.
 Representative transition captures were visually inspected in both regions.
 
 Primary observation record:
-`reference/by-topic/vdp-sms/2026-display-blanking-observations.md`.
+the project's own measurements (unpublished).

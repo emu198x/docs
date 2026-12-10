@@ -83,9 +83,7 @@ step with media present. `insert_media` exposes that existing model and defaults
 to a pending change; the generic tool discards it before guest execution.
 No evidence here calls for changing disk-write encoding or export.
 
-The primary 1985 Hardware Reference Manual, CIA-A PA2 description (umbrella
-`reference/by-system/commodore-amiga/1985-amiga-hardware-reference-manual.docling/in.md`,
-line 5341), says change stays active until insertion plus a step pulse.
+Commodore's primary *Amiga Hardware Reference Manual* (1985), CIA-A PA2 description, says change stays active until insertion plus a step pulse.
 Vendored WinUAE `disk.cpp::drive_eject` asserts `dskchange`, and `drive_step`
 clears it when media is present. The existing Emu198x drive models those
 semantics; the runtime's mount policy bypasses them.

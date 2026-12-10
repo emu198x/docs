@@ -34,7 +34,7 @@ The separate four-screen cartridge RAM proposal is outside this change.
 
 ## Sources and boundaries
 
-- Shared reference: `reference/by-system/nintendo-nes/mmc1-reference.md`.
+- Shared reference: Nintendo's *MMC Cassette Programming Specification* (1986, revised 1987), as read in the project's MMC1 reference notes (unpublished).
 - Reference implementation: `emulators/nes/Mesen2/Core/NES/BaseMapper.cpp`,
   `SetMirroringType`: vertical [0,1,0,1], horizontal [0,0,1,1], lower [0,0,0,0],
   upper [1,1,1,1]. This is implementation precedent.

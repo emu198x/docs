@@ -16,7 +16,7 @@ changes no production clock, API or snapshot contract.
 3. Reject deliberate removal or extension of the delivery delay. Check complete
    nonempty case inventory, exact timed events and output. Retain source hashes
    and observations; extracted implementation remains in local scratch.
-4. Write primary observations to `reference/by-system/atari-8bit/`, then results
+4. Write primary observations to the project's own notes (unpublished), then results
    here. Run synthetic verifier guards, Ruff and C++ warnings-as-errors. Do not
    extend these results to linked reloads, STIMER, control writes or power-up.
 
@@ -60,7 +60,7 @@ Ruff, Rust formatting and diff checks pass. The prerequisite connected-borrow
 capture reruns and passes all four variants during reproduction.
 
 The primary observations are in
-`reference/by-system/atari-8bit/pokey-audf-delivery.md`; source hashes are in
+the project's own measurements (unpublished); source hashes are in
 `summary.json`. The original implementation is distributed through
 [Altirra's author](https://www.virtualdub.org/altirra.html). This is a reference
 implementation comparison, not independent hardware measurement. It does not

@@ -60,7 +60,7 @@ checks and the 12-case ignore-policy self-test pass.
 
 The donor archive has the same omitted inversion; no donor implementation
 was copied. The source correction adds no retained state. Primary evidence
-and hashes are in `reference/by-system/atari-8bit/pokey-output-polarity.md`,
+and hashes are in the project's own measurements (unpublished),
 umbrella commit `1324014d`. The manual is available through
 [Avery Lee's Altirra page](https://www.virtualdub.org/altirra.html).
 

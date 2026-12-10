@@ -71,7 +71,7 @@ with BC2 high. MAME `update_psg` consumes the control levels; Oricutron's
 The [original Oric schematic](https://homepages.uni-regensburg.de/~hep09515/oric1/oric1-1p.gif)
 wires VIA CA2/CB2 to AY BC1/BDIR. The [General Instrument data manual](https://map.grauw.nl/resources/sound/generalinstrument_ay-3-8910.pdf),
 PDF page 2 (printed 5-19), gives the bus-control table. Primary wiring
-provenance is recorded in the umbrella's `reference/by-system/oric/`.
+provenance is the Oric Products International *Service Manual for the Oric-1 and Oric Atmos Microcomputers* (1984) and its schematic.
 Reference implementation paths are
 `emulators/multi-system/mame/src/mame/tangerine/oric.cpp` and
 `emulators/oric/oricutron/{via.c,8912.c}`; these are corroboration, not new
