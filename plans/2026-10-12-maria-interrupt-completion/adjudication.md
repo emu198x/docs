@@ -7,8 +7,7 @@ and does not choose a wall-time delay to fit the guest counter.
 ## Evidence and decision
 
 The primary source record is
-`198x/reference/by-system/atari-7800/gcc-maria-layout-evidence.md` and
-`maria-dma-timing-evidence.md`. The pinned GCC layout supplies the controller's
+the project's own MARIA layout and DMA timing evidence notes (unpublished). The pinned GCC layout supplies the controller's
 input/output pass banks, feedback paths and NMI latch. Direct retained-device
 replay has independently checked the staged model's transfers and capture order.
 The reference FPGA remains the source for already-qualified DMA/bus/clock

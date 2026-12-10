@@ -18,8 +18,8 @@ No production or snapshot changes.
    this plan and issue 191. Production correction remains pending design.
 
 Files: adjacent capture.py, extra.cpp, driver.cpp, test_capture.py,
-baseline.txt.gz and summary.json; umbrella primary note
-reference/by-system/atari-8bit/pokey-pot-clock-switch.md.
+baseline.txt.gz and summary.json; the project's own
+measurements (unpublished).
 
 ## Results
 
@@ -59,7 +59,7 @@ production register accessors.
 Sources: Avery Lee, *Altirra Hardware Reference Manual*, printed pp. 129–132,
 [original distribution](https://www.virtualdub.org/altirra.html), and the original
 POKEY source. They share an author. The primary note is
-`reference/by-system/atari-8bit/pokey-pot-clock-switch.md` in the umbrella.
+the project's own measurements (unpublished).
 The prerequisite capture pins source identities and reruns its negative controls.
 New source/capture hashes are in `summary.json`. Original source stays in scratch.
 

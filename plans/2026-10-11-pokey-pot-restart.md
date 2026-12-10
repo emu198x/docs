@@ -16,8 +16,8 @@ No production code or snapshot changes are included.
    the primary note and this plan. Keep issue 191 open until a verified fix lands.
 
 Files: this plan; adjacent capture.py, driver.cpp, test_capture.py, probe.rs,
-baseline.txt.gz, summary.json and chip-red.log; umbrella primary note
-reference/by-system/atari-8bit/pokey-pot-restart.md. Original source stays in scratch.
+baseline.txt.gz, summary.json and chip-red.log; the project's own
+measurements (unpublished). Original source stays in scratch.
 
 ## Results
 
@@ -65,8 +65,8 @@ The temporary test is removed afterward; production source is unchanged.
 Avery Lee, *Altirra Hardware Reference Manual*, printed pp. 129–132,
 [original distribution](https://www.virtualdub.org/altirra.html), and the original
 POKEY implementation qualified by the preceding digital capture. Primary
-observations are recorded in the umbrella's
-`reference/by-system/atari-8bit/pokey-pot-restart.md`. Pinned source identities
+observations are recorded in the project's own
+measurements (unpublished). Pinned source identities
 are inherited by executing the prerequisite harness, including its negative
 controls. Full observations and assembled-source hashes are in `summary.json`.
 

@@ -13,7 +13,7 @@ new dependency is needed to complete that documentation task.
    standalone Hitachi URL returns 403, so use a separately hashed copy of the
    manufacturer's 1987 data book and record its distinct page numbering. Visually
    inspect register maps, address/raster timing, sync, R8 and cursor diagrams.
-   Add a concise curated `198x/reference/by-topic/crtc-6845/6845-registers-and-signals.md`
+   Add a concise curated register-and-signal note (unpublished)
    citing exact manufacturer pages; retain bulk sources locally.
 2. Inspect `crates/motorola-6845/src/lib.rs` at current source main and its
    BBC/PET call sites. Distinguish implemented behaviour, intended equations

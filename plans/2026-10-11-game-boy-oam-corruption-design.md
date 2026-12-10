@@ -23,7 +23,7 @@ Reference evidence starts from SameBoy
 `208ba4afabffab9edde416f2dbb8ae459e34adb8`; the unmodified original test corpus
 is pinned in `test-data/game-boy-blargg-oam-interrupt.md`. The existing primary
 observation record is
-`198x/reference/by-topic/cpu-sm83/2026-blargg-oam-interrupt-observations.md`.
+the project's own Blargg OAM and interrupt observations (unpublished).
 
 ## Findings
 

@@ -158,4 +158,4 @@ decode) all match the code. The only drift found was stale test counts.
   `:976-994`, 16-bit period `:821-866`, pot scanner `:381-388`).
 - Status docs: `docs/status/outstanding-work.md:243-329` (stale test counts),
   `docs/status/current-system-usability.md:70`, `docs/status/drivability-assessment.md:276`.
-- Reference: `reference/by-system/atari-8bit/{atari-8bit-reference.md,mappingtheatari.md}`.
+- Reference: *De Re Atari* (Atari, 1982) and *Mapping the Atari* (Ian Chadwick, revised edition, 1985), as drawn together in the project's Atari 8-bit reference notes (unpublished).

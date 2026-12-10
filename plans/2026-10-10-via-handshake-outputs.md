@@ -19,8 +19,7 @@ helper with writes. The probe's B-read controls and both write-pulse
 controls pass their immediate-level expectations.
 
 Primary source: MOS 6522 preliminary datasheet, November 1977, the
-Peripheral A/B Handshake sections and PCR control tables in
-`../../reference/by-topic/via-6522/mos-6522-preliminary-nov-1977/mos-6522-preliminary-nov-1977.md`.
+Peripheral A/B Handshake sections and PCR control tables of that datasheet.
 CA2 mode 100 goes low on ORA read/write and high on active CA1; mode 101
 pulses on ORA read/write. CB2's corresponding initiation is ORB write only.
 The existing VICE reference corroborates this in `viacore_store`,

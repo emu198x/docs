@@ -82,8 +82,8 @@ consistency test and does not satisfy #212's active-display reference gate.
 No test was disabled or removed, and no timing implementation was changed.
 
 The primary observation and corrected hardware reference are committed in
-umbrella `0eddb4ae` (not pushed):
-`reference/by-topic/vdp-sms/2026-background-zero-observations.md`.
+umbrella `0eddb4ae` (not pushed), as the project's own observations (unpublished) on
+the Sega Mark III Software Reference Manual (Sega, 1986).
 
 ## Reproduction and evidence
 

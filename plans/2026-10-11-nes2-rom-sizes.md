@@ -29,8 +29,7 @@ Submapper, timing, console and RAM metadata remain part of the full issue.
 Source [PR #1730](https://github.com/emu198x/emu198x/pull/1730), tested head
 `f3604fa2e752dabe1e6a4274d6fd41e3b4bbdf95`, corrects both encodings without
 changing the public header or save-state format. The bounded primary note is
-`reference/by-system/nintendo-nes/2026-nes2-rom-size-observations.md` in the
-umbrella repository.
+the project's own notes (unpublished) on the NESdev Wiki *NES 2.0* specification.
 
 Before the fix, a 40,976-byte exponent image was rejected with
 `iNES file too short: expected 63905808 bytes, got 40976`. A trainer-bearing

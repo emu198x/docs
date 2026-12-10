@@ -79,7 +79,7 @@ The original implementations agree on four independent pages: Mesen
 `ares/fc/cartridge/board/hvc-txrom.cpp` routes two additional pages to cartridge
 RAM alongside CIRAM. These are implementation precedents, not proof that
 every board uses identical RAM chips or wiring. Existing primary context is
-`reference/by-system/nintendo-nes/mmc3-reference.md` and `memory-map.md`.
+Nintendo's *MMC3 Specification* (third edition, 1988) and the Ricoh RP2A03 and RP2C02 development specifications.
 
 Ruff and Rust formatting checks pass. The corpus, compiled hosts and
 third-party binaries are generated locally and are not committed.

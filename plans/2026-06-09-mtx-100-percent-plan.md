@@ -164,5 +164,5 @@ verification rather than asserted fixed. Snapshot status corrected from
 - Tests: `crates/machine-memotech-mtx/tests/boot_trace.rs` (gated `boots_to_basic_ready`, needs 24 KB OS+BASIC+ASSEM ROM), `tests/rom_boot.rs` (gated 16 KB smoke); 15 in-crate machine tests + 2 runtime tests pass, 2 integration tests `#[ignore]` on the copyrighted ROM.
 - Shared chips (consumed, tracked separately): `crates/ti-tms9918/src/lib.rs`, `crates/ti-sn76489/src/lib.rs`, `crates/zilog-z80/` (at ceiling), `crates/zilog-z80-ctc/`.
 - Knowledge/docs: `knowledge/systems/memotech-mtx.md` (stale CTC + keyboard claims), `docs/status/outstanding-work.md:676-728`.
-- Reference: MEMU (`github.com/Memotech-Bill/MEMU`) `src/memu/{mem.c,memu.c,kbd2.c,snd.c}`; MAME `mtx.cpp`; `reference/by-system/memotech-mtx/` (magazines pointer only — no datasheet/hardware reference in-library yet).
+- Reference: MEMU (`github.com/Memotech-Bill/MEMU`) `src/memu/{mem.c,memu.c,kbd2.c,snd.c}`; MAME `mtx.cpp`; Memotech MTX magazine coverage held by the project (pointer only — no datasheet/hardware reference in-library yet).
 

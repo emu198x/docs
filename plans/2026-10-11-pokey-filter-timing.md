@@ -28,7 +28,7 @@ cycle output path cannot represent.
 Exact files: probes, guards and bounded evidence in the adjacent
 `2026-10-11-pokey-filter-timing/` directory. Reuse the extraction conventions in
 `2026-10-11-pokey-noise-sampling/capture.py`. Primary observations belong in
-`reference/by-system/atari-8bit/pokey-filter-timing.md` at the umbrella.
+the project's own measurements (unpublished).
 
 ## Executed evidence
 

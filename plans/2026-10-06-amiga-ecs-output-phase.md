@@ -16,7 +16,7 @@ The user requested tracing and fixing this next.
    instrument only a separate writable reference-source copy under `/tmp`.
    Include OCS controls to distinguish chip behaviour from reference-family
    or capture-origin differences. Record source-supported observations in
-   `reference/by-system/commodore-amiga/2026-ecs-output-phase-observations.md`.
+   the project's own observations (unpublished).
 3. Identify the first divergent stage before choosing a correction. Preserve
    counter ownership, oscillator timing, sprite coordinates and raster crop.
    Existing binding phase decisions explicitly leave ECS calibration open.
