@@ -151,6 +151,6 @@ the doc should reflect the corrected model.
 - Runtime: `crates/runtime-mattel-aquarius/src/{runtime.rs,profiles.rs,snapshot.rs,input.rs}` — firmware gap (`profiles.rs:38-76`), char-ROM rebuild (`runtime.rs:184-203`), empty-audio (`runtime.rs:286-292`), snapshot drop (`snapshot.rs:11-18`).
 - Binary/harness: `crates/emu198x-mattel-aquarius/src/script.rs` (`--bios/--char/--cart/--expansion-kb`, char-ROM load `:165-178`).
 - AY peripheral (shared): `crates/gi-ay-3-8910/src/lib.rs` (I/O ports wired; envelope/noise/shape defects tracked at the chip).
-- Reference: `reference/by-system/mattel-aquarius/` (magazines only — no TEA1002 / hardware datasheet entry); MAME `aquarius.cpp` + `bus/aquarius/mini.cpp` (cited throughout the machine crate).
+- Reference: the project's Aquarius reference notes (unpublished; magazines only — no TEA1002 / hardware datasheet entry); MAME `aquarius.cpp` + `bus/aquarius/mini.cpp` (cited throughout the machine crate).
 - Status: `docs/status/outstanding-work.md:939-973`, `docs/status/drivability-assessment.md:358-365`, `docs/status/current-system-usability.md:68`.
 

@@ -155,4 +155,4 @@ System-doc and profile drift, corrected against the code:
 - VIAs: `crates/mos-via-6522/src/lib.rs` (System VIA `$FE40`, User VIA `$FE60`); ADC `Upd7002` inline at `machine-acorn-bbc-micro/src/lib.rs:189–271`.
 - Runtime + media + snapshot: `crates/runtime-acorn-bbc-micro/src/{runtime.rs,profiles.rs,snapshot.rs,input.rs}` (`load_media` no-op `runtime.rs:190`, `media_slots` empty `profiles.rs:50,57`, snapshot loses live state `snapshot.rs` + `runtime.rs:139`).
 - Tests: `crates/machine-acorn-bbc-micro/tests/bios_boot.rs` (2 `#[ignore]`, need ROMs), 13 in-crate lib tests + 8 in `motorola-6845`.
-- Reference (uncited): `reference/by-system/bbc-micro/{bbc-micro-advanced-user-guide,the-advanced-disk-user-guide-for-the-bbc-micro,bbc-micro-reference}.md`; MiSTer cores in `emulators/bbc-micro/`.
+- Reference (uncited): *The Advanced User Guide for the BBC Micro* (Bray, Dickens & Holmes), *The Advanced Disk User Guide for the BBC Micro*, and the project's BBC Micro reference notes (unpublished); MiSTer cores in `emulators/bbc-micro/`.

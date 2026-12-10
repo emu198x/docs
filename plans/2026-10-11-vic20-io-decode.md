@@ -52,8 +52,7 @@ Verification passes:
 - Machine/runtime Clippy with `-D warnings`, formatting and diff hygiene.
 
 The adjacent logs retain the red regressions and completed validation.
-Primary selection evidence is recorded in the umbrella's
-`reference/by-system/commodore-vic20/vic20-io-selection.md` (commit `3a8ecf48`).
+Primary selection evidence is recorded in the project's own notes (unpublished), commit `3a8ecf48`.
 The [Commodore technical manual](https://www.w3afc.com/uploads/1/3/2/2/132249121/vic-20_the_friendly_computer_technical_manual__pn_990440___2_.pdf)
 supplies the chip-select wiring. VICE `src/vic20/vic20.c` functions
 `vic_via1_via2_*` and `via1_via2_*` supply the digital read-resolution precedent.

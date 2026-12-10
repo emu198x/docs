@@ -94,8 +94,7 @@ is inferred from the PAL filename.
 
 The source remains the pinned
 [GCC layout archive](https://7800.8bitdev.org/images/0/06/GCC_MARIA_Chip_Layout_and_Netlist_Artifacts.zip).
-Hardware observations are recorded first in the umbrella's
-`reference/by-system/atari-7800/gcc-maria-layout-evidence.md`. The original
+Hardware observations are recorded first in the project's own notes on the GCC MARIA layout archive (unpublished). The original
 geometry and complete networks remain outside Git.
 
 ## Reproduction

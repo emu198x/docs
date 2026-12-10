@@ -33,8 +33,8 @@ it seeded R16/R17 using software writes that the hardware cannot perform.
 The manufacturer tables are Motorola MC6845 (1977), PDF page 11, Table 2, and
 Hitachi U70-A (1987), printed page 147 / PDF page 158. Provenance records:
 
-- `reference/by-topic/crtc-6845/1977-motorola-mc6845-crtc.source.json`
-- `reference/by-topic/crtc-6845/1987-hitachi-peripheral-data-book.source.json`
+- Motorola, *MC6845 CRT Controller (CRTC)* (1977)
+- Hitachi, *8/16-Bit Peripheral LSI Data Book* (U70-A, 1987)
 
 `reference.py` extracts the unchanged R0–R17 cases from MAME's
 `mc6845_device::register_w`, with a hash check on the source. Its original wrapper

@@ -5,7 +5,7 @@ title: "plan: Sega Master System to 100% — cart RAM/saves, control ports, BIOS
 type: plan
 date: 2026-06-09
 system: docs/systems/sega/master-system.md
-basis: code-grounded survey of machine-/runtime-/emu198x-sega-master-system + sega-vdp + ti-sn76489 + zilog-z80, four shared-chip assessments, live test runs, and cross-check against reference/by-system/sega-master-system/sms-reference.md and reference/by-topic/vdp-sms/vdp-sms-reference.md, 2026-06-09
+basis: code-grounded survey of machine-/runtime-/emu198x-sega-master-system + sega-vdp + ti-sn76489 + zilog-z80, four shared-chip assessments, live test runs, and cross-check against the project's SMS and VDP reference notes (unpublished; drawn from Bitmap Books, SEGA Master System - a visual compendium, 2019, and the SMS Power! documentation), 2026-06-09
 ---
 
 # Sega Master System — road to 100%
@@ -172,8 +172,8 @@ alone.
   legacy-mode stub (:487-489), stale doc (:18-19).
 - PSG: `crates/ti-sn76489/src/lib.rs` — period-0 (:189-194), stereo stub
   (:273-283), `save_state` (:329).
-- Reference: `reference/by-system/sega-master-system/sms-reference.md`,
-  `reference/by-topic/vdp-sms/vdp-sms-reference.md`,
-  `reference/by-topic/.../psg-sn76489-reference.md`; reference emulators MEKA /
+- Reference: Bitmap Books, *SEGA Master System: a visual compendium* (2019),
+  SMS Power! VDP documentation <https://www.smspower.org/Development/>,
+  Texas Instruments SN76489AN data sheet and SMS Power! SN76489 documentation; reference emulators MEKA /
   Emulicious for VDP/mapper edge cases.
 

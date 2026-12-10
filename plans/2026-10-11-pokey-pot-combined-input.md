@@ -16,7 +16,7 @@ No production architecture or save schema changes are included.
    the primary reference, this plan and issue 191 before designing the correction.
 
 Files: adjacent capture.py, driver.cpp, test_capture.py, baseline.txt.gz and
-summary.json; umbrella reference/by-system/atari-8bit/pokey-pot-combined-input.md.
+summary.json; the project's own measurements (unpublished).
 All original source is extracted only in scratch.
 
 ## Results
@@ -65,8 +65,7 @@ this is not whole-chip integration. Original sources are pinned and extracted
 only in scratch. Original source: Avery Lee's *Altirra Hardware Reference
 Manual*, printed pp. 129–132, and POKEY implementation,
 [distribution](https://www.virtualdub.org/altirra.html). They share an author.
-Primary observations are in the umbrella note
-`reference/by-system/atari-8bit/pokey-pot-combined-input.md`.
+Primary observations are in the project's own measurements (unpublished).
 
 This evidence does not approve additional saved state. The next design must
 preserve these distinctions and all previous failing probes, while identifying

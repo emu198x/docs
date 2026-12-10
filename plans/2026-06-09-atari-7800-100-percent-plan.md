@@ -155,5 +155,5 @@ the mode-matrix gap live only in source comments.
 - POKEY (for cart audio): `crates/atari-pokey/src/lib.rs` — not yet instantiated by the 7800; carries two confirmed defects (shared POKEY finding).
 - Tests: `crates/machine-atari-7800/tests/cart_boot.rs` (gated; `EMU198X_ATARI_7800_CART`), inline tests in machine (19), MARIA (15), POKEY (14), runtime (2).
 - Status: `docs/status/outstanding-work.md:330-395`, `docs/status/current-system-usability.md:79`, `docs/status/drivability-assessment.md:277-301`.
-- Reference: a7800/MAME (`maria.cpp`, `tia_r`), 7800 MiSTer core (`DMA.sv`, `line_ram.sv`); 7800-specific prose reference is thin under `198x/reference/by-system/atari-8bit/`.
+- Reference: a7800/MAME (`maria.cpp`, `tia_r`), 7800 MiSTer core (`DMA.sv`, `line_ram.sv`); 7800-specific prose reference is thin in the project's Atari 8-bit reference notes (unpublished).
 

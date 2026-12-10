@@ -19,7 +19,7 @@ counter/audio stages do not authorise a new capacitor model.
 
 Files: this plan and its adjacent capture.py, scaffold.cpp, driver.cpp,
 test_capture.py, probe.rs, baseline.txt, summary.json and chip-red.log. Primary
-observations: reference/by-system/atari-8bit/pokey-pot-scan.md in the umbrella.
+observations: the project's own measurements (unpublished).
 No production change or issue closure is claimed by this investigation.
 
 ## Results
@@ -62,7 +62,7 @@ validation, not new physical hardware measurement. The selected /114 origin is
 explicit; physical SKCTL write phase is not qualified. Public targets assume
 fresh discharged high-resistance inputs; they do not calibrate analogue charge.
 Hashes, observations and limits are recorded in `summary.json` and in the
-umbrella primary note `reference/by-system/atari-8bit/pokey-pot-scan.md`.
+the project's own measurements (unpublished).
 
 ## Reproduce
 

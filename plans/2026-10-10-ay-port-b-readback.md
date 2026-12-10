@@ -32,8 +32,8 @@ mask, but returns port B's output latch without consulting `port_b_input`.
 External devices pulling a B pin low therefore disappear from readback when
 R7 bit 7 selects output mode. Both ports should resolve the same way.
 
-The manufacturer's I/O-port sections in
-`reference/by-topic/psg-ay-3-8910/` describe both ports as equivalent I/O
+The manufacturer's I/O-port sections in the General Instrument
+AY-3-8910/8912/8913 data manual and the Yamaha YM2149 SSG data sheet describe both ports as equivalent I/O
 blocks. [Kevin Thacker's hardware observations](https://cpctech.cpcwiki.de/docs/psgnotes.htm)
 explicitly describe output-mode readback as the stored value ANDed with
 external inputs for both ports. MAME `ay8910_read_ym` consults external port

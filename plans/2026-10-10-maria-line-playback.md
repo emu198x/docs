@@ -31,7 +31,7 @@ machine's aggregate bus ownership. Source PR #1704 remains draft until those
 gates and POKEY clock/sampling separation are complete. No new dependency or
 framebuffer geometry change is needed.
 
-Primary source: `reference/by-system/atari-7800/atari-7800-software-guide.txt`,
+Primary source: Atari's *7800 Software Guide*,
 sections Display, CTRL and graphics modes. Implementation precedents:
 `mame/src/mame/atari/maria.cpp` and qualified Atari7800_MiSTer revision
 `29aaacbbed127c670972c8a0a950ca82dc87e5df`, `line_ram.sv` and `video_sync.sv`.

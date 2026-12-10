@@ -145,7 +145,7 @@ System-doc and reference-layer touch-ups surfaced while surveying:
   (`snapshot.rs:10-44`). Recorded here as a **bug**, not a deferral — restore
   must either be lossless or report unsupported.
 - **No reference-layer / knowledge distillation for the Einstein.** The primary
-  library has only `reference/by-system/tatung-einstein/magazines.md` — no
+  library has only the project's Einstein magazine notes (unpublished) — no
   datasheet, service manual, or hardware distillation — and there is no
   `knowledge/systems/einstein` doc. The entire system spec is sourced from
   MAME's `tatung/einstein.cpp` (`lib.rs:38-39`; `einstein.md:66-69`). Accuracy

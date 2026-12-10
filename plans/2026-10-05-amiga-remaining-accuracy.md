@@ -487,7 +487,7 @@ bounded design should preserve free comparison/wake stages and investigate
 start/admission at refresh before changing the saved pipeline.
 
 Primary observation record:
-`198x/reference/by-system/commodore-amiga/2026-copper-blitter-wake-observations.md`.
+the project's own measurements (unpublished).
 Temporary reference logging and runnable executable have been restored with
 baseline hash checks. Original temporary trace build failure (missing forward
 declaration), launch failure outside FS-UAE's resource directory and native
@@ -1674,7 +1674,7 @@ production state, reproduce the distinct DDFSTRT and DDFSTOP write phases.
    Record actual MOVE/service positions rather than trusting old tests that
    prime one Copper word and expect the other to retire immediately.
 3. Record source observations in
-   `reference/by-system/commodore-amiga/2026-copper-blitter-wake-observations.md`.
+   the project's own measurements (unpublished).
    Specify the smallest correction in `commodore-agnus-ocs/src/agnus.rs` and
    the shared driver, including snapshot preservation and validation. If it
    extends the approved saved-state design, obtain agreement on that concrete
