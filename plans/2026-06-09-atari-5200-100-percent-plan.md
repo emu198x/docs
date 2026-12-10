@@ -5,7 +5,7 @@ title: "plan: Atari 5200 SuperSystem to 100% — shared-chip accuracy, cart brea
 type: plan
 date: 2026-06-09
 system: docs/systems/atari/atari-5200.md
-basis: code-grounded survey of machine-atari-5200, runtime-atari-5200, the shared ANTIC/GTIA/POKEY/6502 crates, live test runs, and reference cross-check (mappingtheatari.md, atari-8bit-reference.md), 2026-06-09
+basis: code-grounded survey of machine-atari-5200, runtime-atari-5200, the shared ANTIC/GTIA/POKEY/6502 crates, live test runs, and reference cross-check (Ian Chadwick's *Mapping the Atari*, revised edition, 1985, and Atari's *De Re Atari*, 1982), 2026-06-09
 ---
 
 # Atari 5200 SuperSystem — road to 100%

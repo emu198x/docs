@@ -43,7 +43,7 @@ Affects ColecoVision, MTX, MSX, SG-1000, SVI-328, Einstein.
 - **#135** mid-frame backdrop (VR7) change only affects the next frame's border
 - **#136** sprite attributes evaluated once per line (ignores mid-line writes)
 - **#137** Graphics II colour-table masking for partial-table VR3 values
-- **#138** write the missing `knowledge/chips` distillation (a chip backing 7 systems)
+- **#138** write the missing TMS9918 distillation in the project's local working notes (since retired) (a chip backing 7 systems)
 
 (The SMS `sega-vdp` variant of this family — #139–#146 — is the same lineage; see Tier 3.)
 

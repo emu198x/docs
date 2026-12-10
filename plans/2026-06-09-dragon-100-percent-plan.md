@@ -69,7 +69,7 @@ shared MC6847 artifact/beam rewrite (the genuine long pole, but counted against
 the chip, where the Atom also benefits). Like the Spectrum, the Dragon's
 remaining work is **front-loadable and cheap** — the hard core is already done.
 The launch-irrelevant note applies: the Dragon is explicitly **out of October
-scope** (knowledge/systems/dragon-32.md), so this is the post-October engineering
+scope** (the project's local working notes on the Dragon 32, since retired), so this is the post-October engineering
 bar, not a deadline.
 
 Effort key: **S** = hours · **M** = a few days · **L** = 1–2 weeks · **XL** = multi-week.
@@ -110,7 +110,7 @@ Effort key: **S** = hours · **M** = a few days · **L** = 1–2 weeks · **XL**
 
 ## Done as part of this plan (free, ~half a day)
 
-Knowledge-doc drift eradicated. `knowledge/systems/dragon-32.md` "Notably not done
+Knowledge-doc drift eradicated. The project's local working notes on the Dragon 32 (since retired) "Notably not done
 yet" lists four items that are **all done and tested**: **Dragon 64 mode**
 (three hardware models + `EXEC 48000` golden test, golden_basic.rs:71),
 **cartridge audio** (`DragonAudioSource::Cart` in the mux, lib.rs:2367 +
@@ -153,4 +153,4 @@ re-anchored to "near-complete core, artifact-colour + ACIA the remaining gaps".
 - Runtime + profiles: `crates/runtime-dragon/src/{runtime.rs,profiles.rs}` (Dragon32Pal + Dragon64Pal).
 - Tests: `crates/runtime-dragon/tests/golden_basic.rs` (real-ROM gated "when available"), `crates/machine-dragon-32/src/lib.rs` test module (69 tests).
 - Reference: *Inside the Dragon* (Addison-Wesley Publishing Company, 1983), as drawn together in the project's Dragon 32 reference notes (unpublished); XRoar (`emulators/dragon-coco/`).
-- Docs to re-anchor: `knowledge/systems/dragon-32.md`, `docs/status/outstanding-work.md:132-142`, `docs/status/current-system-usability.md:51`.
+- Docs to re-anchor: the project's local working notes on the Dragon 32 (since retired), `docs/status/outstanding-work.md:132-142`, `docs/status/current-system-usability.md:51`.

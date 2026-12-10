@@ -129,7 +129,7 @@ or `AskUserQuestion` *before* writing trait code — the project rule is
 - Any C64/NES/Amiga code. Phase 0.3 only validates the trait against
   the Spectrum.
 - The wiki. Once Phase 0.3 lands, the System trait warrants a wiki
-  page in `knowledge/concepts/` — but write the trait first.
+  page in the project's local working notes (since retired) — but write the trait first.
 
 ## Definition of done
 
