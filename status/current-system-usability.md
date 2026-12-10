@@ -203,7 +203,7 @@ profiles have fresh synthetic backdrop captures, while the pinned browser
 family is withheld until its PAL clock correction is published.
 
 See [source PR #2222](https://github.com/emu198x/emu198x/pull/2222), the
-primary audit (umbrella PR #291, private) and the
+primary audit (private 198x pull request #291, private) and the
 [plan](../plans/2026-11-01-sg1000-and-board-identity-audit.md). The Oric/5200 scope corrections do not complete their remaining board work;
 the three implemented SG configurations are split without claiming all PCB populations.
 

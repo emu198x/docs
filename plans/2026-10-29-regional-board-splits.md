@@ -83,7 +83,7 @@ remove task worktrees/caches/processes. Preserve unrelated work and worktrees.
 
 ## Independent reference correction completed
 
-Umbrella PR #288 (private) removes the stale instruction to collapse
+Private 198x pull request #288 removes the stale instruction to collapse
 SVI-318/328 into a RAM-size parameter. The original service-manual scan was
 rendered and visually checked at printed p. 4.45 / PDF p. 78: eight 4116 chips
 for 16 KiB user RAM, eight 4164 chips for 64 KiB, and separate 16 KiB VRAM.

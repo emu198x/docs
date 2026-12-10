@@ -21,10 +21,10 @@ leaflets 52/53/56/63(b), pp. 69–72, document fitted changes including cassette
 loading and power-up initialization. The present ROM profiles do not qualify
 every such population. Revision-specific owners remain open under #2144.
 
-The primary-source audit (umbrella PR #294, private)
+The primary-source audit (private 198x pull request #294, private)
 records the assembly numbers, fitted changes and transcription ambiguities.
 
-The complete original schematic audit (umbrella PR #297, private)
+The complete original schematic audit (private 198x pull request #297, private)
 identifies BN0130 **circuit issue 7**, C/N63, dated 24-2-84, and supplies the
 R26-to-IC22-pin-8 connection for that drawing. It still does not identify the
 physical PCB issue or every fitted amplifier/modification population. The
