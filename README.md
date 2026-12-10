@@ -44,19 +44,21 @@ See [`198x/decisions/publishing-third-party-imagery.md`](https://github.com/stev
 
 Agents should read [`CLAUDE.md`](CLAUDE.md) before editing this repo. `AGENTS.md` is a symlink to the same file.
 
-## Citations to the primary reference library
+## Citing sources
 
-Paths written as `reference/by-system/...` refer to the project's **primary
-source library** — the manuals, datasheets, magazines and service documentation
-that hardware facts here are distilled from.
+Hardware facts here are distilled from the project's **primary source
+library**: the manuals, datasheets, magazines and service documentation it
+holds for reference.
 
 That library is **not public, and will not be made public.** It holds
 third-party material the project may hold for reference but may not
 redistribute: manufacturer documentation, book and magazine scans, and mirrored
 community sites. Keeping it private is what makes holding it legitimate.
 
-These citations are therefore **provenance records, not links.** They name which
-document a fact came from so the claim is traceable and auditable, and so a
-reader can seek out the same source independently. The facts themselves are
-freely reusable — facts are not copyrightable, and this repository is openly
-licensed.
+So nothing in this repository cites a path into it. A path such as
+`reference/by-system/...` tells a reader nothing and points at material they
+cannot open. **Name the published source instead**: title, publisher or author,
+year, and page or section. That is enough for anyone to find the same document
+independently. Where a fact rests on the project's own measurement, say so.
+The facts themselves are freely reusable — facts are not copyrightable, and
+this repository is openly licensed.
