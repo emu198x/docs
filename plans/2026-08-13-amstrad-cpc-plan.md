@@ -45,8 +45,8 @@ manufacturer of the later Spectrums — and is used only by
    (**Arnold**, **ACE-DL**) would still add value and should be vendored when
    convenient, but it does not gate the work.
 2. **Gather the Gate Array's hardware facts — into this plan, not
-   `knowledge/chips/`.** An earlier draft had step 2 writing
-   `knowledge/chips/amstrad-gate-array.md` up front. That is the wrong order:
+   the project's local working notes (since retired).** An earlier draft had step 2 writing
+   a Gate Array page in those notes up front. That is the wrong order:
    `knowledge/SCHEMA.md` requires chip pages to describe the *current codebase*
    ("every claim must reflect the current codebase"), and every existing page
    carries a `## Crate` section naming the crate it documents. The chip page gets
@@ -173,7 +173,7 @@ the #887 sampling question on evidence rather than on the Spectrum alone.
 Each step ends green, in the spirit of one commit's worth of work:
 
 1. Vendor the reference emulator; write its INDEX. *(prerequisite)*
-2. `knowledge/chips/amstrad-gate-array.md` from the reference library.
+2. A Gate Array page in the project's local working notes (since retired), from the reference library.
 3. `amstrad-gate-array` crate: video modes and palette first, with unit tests
    against known pen/ink encodings. No machine yet.
 4. Add ROM/RAM paging to the crate.

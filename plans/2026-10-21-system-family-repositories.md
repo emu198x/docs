@@ -210,7 +210,7 @@ separate listed repositories.
 
 SG-1000 and SC-3000 share the SG-1000-family repository, including their model
 variants. The source knowledge record
-`knowledge/systems/sega-sg-1000/overview.md` and its upward reference citations
+(the project's local working note on the SG-1000, since retired) and its upward reference citations
 distinguish their RAM and I/O circuitry as well as the keyboard. Shared ownership
 does not imply identical hardware or claim that SC-3000 is already implemented.
 

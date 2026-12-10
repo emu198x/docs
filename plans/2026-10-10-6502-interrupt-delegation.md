@@ -28,7 +28,7 @@ claiming the ROMs pass.
    ROM SHA-256 hashes and source identity here without ROM payloads.
 3. Audit constructors/dependencies in NES, Atom, BBC Micro, Electron, Atari
    2600/5200/7800/800XL, PET, VIC-20 and Oric. Update
-   `knowledge/chips/mos-6502.md`, its index entry and append-only log with the
+   the MOS 6502 note in the project's local working notes (since retired), its index entry and append-only log with the
    delegated coverage and limits. Do not equate shared CPU validation with each
    board's interrupt-source timing, or close Dormann issue #124.
 4. Run shared CPU unit tests, focused NES gate, formatting and focused Clippy;
@@ -96,7 +96,7 @@ interrupt/decimal harnesses in issue #124. The suite readme warns that
 `2-nmi_and_brk` can occasionally fail on hardware due to PPU/CPU synchronisation;
 these results describe the emulator's startup alignment.
 
-Issue #126's requested `knowledge/chips/mos-6502.md` note, knowledge index and
+Issue #126's requested MOS 6502 note in the project's local working notes (since retired), knowledge index and
 append-only log were updated locally. Those files are deliberately ignored by
 the source repository under its docs-site decision. This tracked record and
 the source harness preserve the reproducible evidence publicly without

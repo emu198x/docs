@@ -82,6 +82,5 @@ rejects the old pinned sample record with exit 1. The new record passes:
 python3 plans/2026-10-10-c64-reverse-keyboard-scan/check-record.py plans/2026-10-10-c64-reverse-keyboard-scan/native-results.json.gz
 ```
 
-The local ignored hardware distillations under `knowledge/systems/` and
-`knowledge/chips/` were updated to describe both directions and the remaining
+The local ignored hardware distillations in the project's local working notes (since retired) were updated to describe both directions and the remaining
 matrix-model boundary. This plan preserves that boundary in version control.

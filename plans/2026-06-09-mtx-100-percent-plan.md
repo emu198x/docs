@@ -80,7 +80,7 @@ Effort key: **S** = hours · **M** = a few days · **L** = 1–2 weeks · **XL**
 |------|--------|-------|
 | **`.mtx` / `.run` program loading** | **L** | No loader exists. The MTX's native software format is the `.mtx` tape image (and `.run` direct-load). MEMU loads these by injecting into RAM at the OS load vectors. Needs a `format-memotech-mtx` crate + a `MediaKind` slot + `load_media` wiring (`runtime.rs:175` is a no-op today). Highest leverage: without it nothing but BASIC type-ins run. |
 | **Functional save-state** | **M** | `snapshot.rs` is a stub — persists only time/model/rom, not machine state. Add full state: RAM blocks, `page_reg`, VDP (VRAM + registers + beam), PSG, CTC, keyboard, CPU registers, `master_clock`/`frame_count`. The chips already have `save_state`/`load_state` (per shared-chip findings); the machine must serialise them. Without this, the snapshot/restore surface silently loses everything. |
-| **Keyboard-matrix verification** | **S–M** | `input.rs` `MtxKey::matrix()` has a *full* physical key→(row,bit) map (lines 89+), but the status doc and knowledge doc both claim the matrix is "not yet aligned to MEMU's grid" (`outstanding-work.md:722-724`, `knowledge/systems/memotech-mtx.md`). Code and docs disagree — verify the map against MEMU `kbd2.c` and either confirm-and-fix-docs or correct the map. Needs-runtime-verification: typing accuracy. |
+| **Keyboard-matrix verification** | **S–M** | `input.rs` `MtxKey::matrix()` has a *full* physical key→(row,bit) map (lines 89+), but the status doc and knowledge doc both claim the matrix is "not yet aligned to MEMU's grid" (`outstanding-work.md:722-724`, the project's local working notes on the MTX, since retired). Code and docs disagree — verify the map against MEMU `kbd2.c` and either confirm-and-fix-docs or correct the map. Needs-runtime-verification: typing accuracy. |
 | **Doc-drift fix** | **S** | The knowledge doc's "Interrupts — VDP via the Z80 CTC (**not yet wired**)" section is stale: the CTC *is* wired (`lib.rs:194-196,245-251`, `boot_trace.rs` asserts it). Also reconcile the keyboard-matrix claim above. Free, ~half a day. |
 
 ## Tier B — Peripheral + accuracy finish
@@ -107,7 +107,7 @@ accuracy:
   reflected (`lib.rs:338-340`). Needs-runtime-verification of MTX impact.
 - **SN76489 period-N=0 not clamped to N=1** — diverges from the documented
   hardware rule (`ti-sn76489/src/lib.rs:189-194`). Affects MTX tone/noise.
-- **TMS9918 distillation doc gap** — no `knowledge/chips/` entry for the TMS9918
+- **TMS9918 distillation doc gap** — no TMS9918 entry in the project's local working notes (since retired)
   despite it backing the MTX and six other systems; MTX VDP accuracy work is
   unanchored to a primary-source distillation.
 
@@ -127,7 +127,7 @@ Game Gear stereo stub — it uses the SN76489A 16-bit LFSR, which is correct for
 ## Done as part of this plan (free, ~half a day)
 
 Doc-drift eradicated. The knowledge doc
-(`knowledge/systems/memotech-mtx.md`) still carries an "Interrupts — VDP via the
+(the project's local working notes on the MTX, since retired) still carries an "Interrupts — VDP via the
 Z80 CTC (**not yet wired**)" section that the code contradicts: the CTC **is**
 wired (`lib.rs:194-196`, `boot_trace.rs` asserts channel 0 running with
 interrupts enabled). The same doc and `outstanding-work.md:722-724` claim the
@@ -163,6 +163,6 @@ verification rather than asserted fixed. Snapshot status corrected from
 - Runtime (media no-op, save-state stub): `crates/runtime-memotech-mtx/src/runtime.rs:175` (`load_media`), `crates/runtime-memotech-mtx/src/snapshot.rs` (stub — no machine state), `crates/runtime-memotech-mtx/src/profiles.rs:66` (empty `media_slots`).
 - Tests: `crates/machine-memotech-mtx/tests/boot_trace.rs` (gated `boots_to_basic_ready`, needs 24 KB OS+BASIC+ASSEM ROM), `tests/rom_boot.rs` (gated 16 KB smoke); 15 in-crate machine tests + 2 runtime tests pass, 2 integration tests `#[ignore]` on the copyrighted ROM.
 - Shared chips (consumed, tracked separately): `crates/ti-tms9918/src/lib.rs`, `crates/ti-sn76489/src/lib.rs`, `crates/zilog-z80/` (at ceiling), `crates/zilog-z80-ctc/`.
-- Knowledge/docs: `knowledge/systems/memotech-mtx.md` (stale CTC + keyboard claims), `docs/status/outstanding-work.md:676-728`.
+- Knowledge/docs: the project's local working notes on the MTX (since retired; stale CTC + keyboard claims), `docs/status/outstanding-work.md:676-728`.
 - Reference: MEMU (`github.com/Memotech-Bill/MEMU`) `src/memu/{mem.c,memu.c,kbd2.c,snd.c}`; MAME `mtx.cpp`; Memotech MTX magazine coverage held by the project (pointer only — no datasheet/hardware reference in-library yet).
 

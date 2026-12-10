@@ -47,7 +47,7 @@ ROM image. Headless extended system. Z80 + TMS9918A + SN76489 + Z80 CTC.
 ## Validated against
 
 - MEMU (`github.com/Memotech-Bill/MEMU`) — `mem.c` paging, `memu.c` I/O, `kbd2.c`
-  keyboard model. Full map: `knowledge/systems/memotech-mtx.md`.
+  keyboard model. Full map: the project's local working notes on the MTX (since retired).
 - `boots_to_basic_ready` (asserts CTC ch0 live).
 
 ## Timing & cycle-accuracy

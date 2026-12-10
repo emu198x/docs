@@ -18,7 +18,7 @@ new dependency is needed to complete that documentation task.
 2. Inspect `crates/motorola-6845/src/lib.rs` at current source main and its
    BBC/PET call sites. Distinguish implemented behaviour, intended equations
    and missing functionality; do not label comments as runtime evidence.
-3. Correct `Emu198x/emu198x/knowledge/chips/motorola-6845.md`, index/log entries and
+3. Correct the project's local working note on the Motorola 6845 (since retired), index/log entries and
    explicit scoped private recovery copies under `198x/knowledge/private/`.
    Do not capture unrelated working knowledge changes.
 4. Publish the implementation/reference boundary in the docs repo, with source
