@@ -3,7 +3,7 @@
 The complete original BN0130 schematic is identified as circuit issue 7,
 C/N63, dated 24-2-84. Its R26 connection is legible: 2.2 kohm between IC22
 pin 8 and 0 V. Both original image halves are verified and archived privately;
-[the primary audit](https://github.com/stevehill1981/198x/pull/297) records
+the primary audit (umbrella PR #297, private) records
 provenance and the nonmonotonic earlier revision-date inscriptions.
 
 This narrows the electrical population without identifying a physical PCB
