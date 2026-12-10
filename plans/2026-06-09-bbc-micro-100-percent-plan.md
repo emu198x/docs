@@ -121,8 +121,8 @@ System-doc and profile drift, corrected against the code:
   "…+ Intel 8271, 16 KB MOS ROM…" but there is no 8271 crate, no FDC dependency, and
   `media_slots: vec![]` (`profiles.rs:57`). Either remove the 8271 claim or gate it behind
   the Tier-B FDC work.
-- **No `knowledge/chips/motorola-6845.md` and no `knowledge/systems/` BBC entry exist**
-  (confirmed by `ls`), and the system doc's own "Validated against" section records **no**
+- **No Motorola 6845 or BBC entry exists in the project's local working notes (since retired)**
+  (confirmed by listing them), and the system doc's own "Validated against" section records **no**
   BBC-specific cross-check (`bbc-micro.md:42`). The reference library has strong primary
   sources — `bbc-micro-advanced-user-guide`, `the-advanced-disk-user-guide-for-the-bbc-micro`,
   `bbc-micro-reference` — that the distillation layer should cite.

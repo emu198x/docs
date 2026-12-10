@@ -26,8 +26,7 @@ Source commit `be281cdc426a9337e320e624d9332262cbac3f18` changes:
 - `test-data/game-boy-blargg-oam-interrupt.md`: corpus identity, commands,
   complete result ledger and limits.
 
-The local-only knowledge overview at the primary source checkout,
-`knowledge/systems/nintendo-game-boy/overview.md`, also records the new results.
+The project's local working note on the Game Boy (since retired) also records the new results.
 The durable published copy is the test-data ledger. The primary observation
 record is the project's own measurements (unpublished).
 
