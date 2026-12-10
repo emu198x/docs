@@ -38,7 +38,7 @@ Power Base Converter, pad type and cartridge remain configurations.
    task worktrees/caches after verifying commit retention.
 
 Source: Sega's Software Manual, system I/O/version register at `$A10001`, in
-`reference/by-system/sega-megadrive/1990-sega-genesis-software-manual.txt` (printed
+the *Sega Genesis Software Manual* (Sega; printed
 page 71, revision 02/20/92) specifies independent domestic/overseas and NTSC/PAL
 bits. This task separates the three already modelled combinations. It does not
 invent board revision, TMSS or sound-chip variants, add SC-3000 support, alter

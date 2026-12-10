@@ -24,8 +24,8 @@ remain explicit below.
 The GI AY-3-8910/8912/8913 data manual, PDF page 2 (printed 5-19), describes
 DA7–DA4 as chip-select bits, normally factory-programmed to zero. A wrong
 high-order address places the bidirectional bus buffers in high impedance;
-a valid address latches the low four bits. The primary PDF and provenance
-are under `reference/by-topic/psg-ay-3-8910/`.
+a valid address latches the low four bits. The primary document is the
+*AY-3-8910/8912/8913 Programmable Sound Generator Data Manual* (General Instrument).
 
 MAME `ay8910_device::ay8910_write_ym` compares the high nibble to zero,
 preserves the register latch on a mismatch and suppresses data writes.

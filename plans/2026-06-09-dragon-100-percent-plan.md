@@ -5,7 +5,7 @@ title: "plan: Dragon 32 to 100% — a near-finished core, an artifact-colour lon
 type: plan
 date: 2026-06-09
 system: docs/systems/dragon/dragon-32.md
-basis: code-grounded survey of every Dragon crate + live test runs (69 machine, 28 runtime, 10 golden_basic, chip crates all green), cross-checked against established 6809/MC6847 chip findings and reference/by-system/dragon-32, 2026-06-09
+basis: code-grounded survey of every Dragon crate + live test runs (69 machine, 28 runtime, 10 golden_basic, chip crates all green), cross-checked against established 6809/MC6847 chip findings and the project's Dragon 32 reference notes (unpublished), 2026-06-09
 ---
 
 # Dragon 32 — road to 100%
@@ -152,5 +152,5 @@ re-anchored to "near-complete core, artifact-colour + ACIA the remaining gaps".
 - Media formats: `crates/format-dragon-{cas,disk,bin,pak}/src/lib.rs` (CAS / VDK / DragonDOS .BIN / PAK-snapshot+cart).
 - Runtime + profiles: `crates/runtime-dragon/src/{runtime.rs,profiles.rs}` (Dragon32Pal + Dragon64Pal).
 - Tests: `crates/runtime-dragon/tests/golden_basic.rs` (real-ROM gated "when available"), `crates/machine-dragon-32/src/lib.rs` test module (69 tests).
-- Reference: `reference/by-system/dragon-32/{dragon32-reference.md,insidethedragon.md}`; XRoar (`emulators/dragon-coco/`).
+- Reference: *Inside the Dragon* (Addison-Wesley Publishing Company, 1983), as drawn together in the project's Dragon 32 reference notes (unpublished); XRoar (`emulators/dragon-coco/`).
 - Docs to re-anchor: `knowledge/systems/dragon-32.md`, `docs/status/outstanding-work.md:132-142`, `docs/status/current-system-usability.md:51`.

@@ -45,7 +45,7 @@ contract; no nominal timing or format-version changes are implied.
 ## Work and verification
 
 1. Read each core, runtime and source anchors. ZX80 D11 and ZX81 pin 22 are
-   documented in `reference/by-system/sinclair-zx80/` and `sinclair-zx81/`.
+   documented in "How the ZX80 Generates Video" (Tynemouth Software, 2023) and Grant Searle's ZX80 hardware page for the ZX80, and *The Ins and Outs of the TS1000 & ZX81: A Hardware Manual* (Don Thomasson, Melbourne House, 1983) for the ZX81.
    Check Atari primary/programming references before moving region wiring.
 2. Before extraction, add per-family original-state captures under
    `test-data/{zx80,zx81,atari-2600,atari-7800}/board-split-*`, with test-only recipes in

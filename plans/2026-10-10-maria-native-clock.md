@@ -77,7 +77,7 @@ accesses. Its assertion delay varies with CPU phase. The isolated harness's
 17-tick delay is therefore not a production constant. The primary acceptance
 specification describes a one-CPU-cycle pulse, while this reference uses two.
 The primary evidence and revision limits are recorded first in
-`198x/reference/by-system/atari-7800/maria-dma-timing-evidence.md`.
+the project's own notes on the *GCC1702B MARIA Chip Acceptance Specification* (General Computer Company, 1984) and the *7800 Software Guide* (Atari) (unpublished).
 
 Next gates: populated headers/graphics, actual bus-fetch timestamps, DMA cutoff,
 line-buffer playback mapping, and adjudication of the standalone production

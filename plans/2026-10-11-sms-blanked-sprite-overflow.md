@@ -78,4 +78,4 @@ PPMs. Each input pulse is in the retained runner, not injected into guest RAM.
 Verify the completed sprite page before interpreting zero result bytes.
 
 Primary observation record:
-`reference/by-topic/vdp-sms/2026-vdptest-sprite-observations.md` in the umbrella.
+the project's own observations (unpublished) from FluBBa's SMS VDP Test 1.31.

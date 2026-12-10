@@ -6,7 +6,7 @@ coupling timer advancement and sample production. MiSTer's `rtl/cart.sv`
 connects both POKEYs' `ENABLE_179` to `pclk0`; `top.sv` routes the actual
 MARIA-generated CPU phase-2 strobe there, independently of Sally's HALT.
 The Atari software guide identifies the cartridge clock as CPU phase 2
-(`reference/by-system/atari-7800/atari-7800-software-guide.md`, cartridge
+(*7800 Software Guide*, Atari, cartridge
 connector description).
 The qualified MARIA clock vectors already cover fast and stretched accesses.
 

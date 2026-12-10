@@ -14,11 +14,9 @@ the unmodified TOSEC TZX and the English 128K ROM pair. ROMs, the tape and
 save states are local inputs/outputs and are not included here.
 
 Sinclair's *ZX Spectrum 128 Introduction*, “Tape Loader” and “48 BASIC”,
-explicitly directs 48K/16K tape programs through 48 BASIC. The local primary
-source is
-[`reference/by-system/sinclair-zx-spectrum/zx-spectrum-128-introduction-sinclair.txt`](../../../../reference/by-system/sinclair-zx-spectrum/zx-spectrum-128-introduction-sinclair.txt)
-in the umbrella checkout, lines 298–303 and 323–344; provenance is in its
-adjacent `.source.json`.
+explicitly directs 48K/16K tape programs through 48 BASIC. The source is
+*ZX Spectrum 128 Introduction* (Sinclair Research Ltd, 1985), lines 298–303 and
+323–344 of the project's local text extract.
 
 ## Observations
 

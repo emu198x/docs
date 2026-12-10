@@ -53,7 +53,7 @@ manufacturer of the later Spectrums — and is used only by
    written when the crate exists, describing it. Facts gathered beforehand live
    here.
 
-   Sources: `198x/reference/by-system/amstrad-cpc/` (139 files, including the
+   Sources: the project's Amstrad CPC reference collection (139 files, including the
    **1990 CPC464 Plus service manual** and the **CPC464 firmware guide**), plus
    the three vendored emulators at `198x/emulators/amstrad-cpc/`.
 

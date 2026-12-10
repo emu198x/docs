@@ -58,8 +58,8 @@ byte after the run; `git diff --exit-code` is clean.
 ## A separate zone-handoff defect
 
 The original Atari guide explicitly places a zone's DLI after DMA on the last
-line of the **previous** zone. Source: the local extracted primary document,
-`reference/by-system/atari-7800/atari-7800-software-guide.txt`, lines 247–270.
+line of the **previous** zone. Source: the *7800 Software Guide* (Atari), in the project's
+local extracted text, lines 247–270.
 The PDF volume is not mounted in this session; the local original-document
 text is available and was read directly.
 

@@ -82,7 +82,7 @@ two-tone mode, STIMER/AUDF combinations, other control writes and power-up
 remain open. No production or save-format change is made here.
 
 Primary observations are in
-`reference/by-system/atari-8bit/pokey-stimer-delivery.md`. The original sources
+the project's own measurements (unpublished). The original sources
 are distributed through [Altirra's author](https://www.virtualdub.org/altirra.html).
 Issue192 remains open; the separate staged design is still proposed.
 

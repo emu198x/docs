@@ -10,7 +10,7 @@ basis: code-grounded survey of machine-acorn-atom / runtime-acorn-atom + shared 
 
 # Acorn Atom - road to 100%
 
-Grounded in code and tests. The Atom has no knowledge/systems doc and no reference/by-system/acorn-atom extract (dir exists but empty); sources of truth are the code, its tests, and the status docs. Where docs drift from code, code wins.
+Grounded in code and tests. The Atom has no knowledge/systems doc and no Acorn Atom extract in the project's reference notes (unpublished; none existed then); sources of truth are the code, its tests, and the status docs. Where docs drift from code, code wins.
 
 ## Executive summary
 
@@ -56,7 +56,7 @@ Totals (focused work): Tier A "Curriculum 100%" (.atm + cassette loading, graphi
 
 - "PIA 6520" is wrong - it is an Intel 8255 PPI. outstanding-work.md:653 and the lib.rs file docstring (line 1) say "6520 PIA", but the code uses intel_8255::Ppi8255 (lib.rs:53,66,89). The rows at usability:82 and outstanding-work.md:1267 already say INS8255 correctly; fix the two stale "6520" mentions.
 - Boot/keyboard tests are #[ignore], not in CI. Status prose (usability:82) holds only with a local ROM; note the gating.
-- No knowledge/systems/acorn-atom.md and reference/by-system/acorn-atom/ is empty - worth authoring.
+- No knowledge/systems/acorn-atom.md and the project's Acorn Atom reference notes (unpublished) were empty then - worth authoring.
 
 ## Recommended sequence (highest leverage first)
 
@@ -71,4 +71,4 @@ Totals (focused work): Tier A "Curriculum 100%" (.atm + cassette loading, graphi
 - Runtime: crates/runtime-acorn-atom/src/runtime.rs (:159-166, :196-202); profiles.rs:76; snapshot.rs:10-16.
 - Tests: crates/machine-acorn-atom/tests/{rom_boot.rs,keyboard_type.rs} (both #[ignore]); 8 unit tests pass.
 - Status: docs/status/outstanding-work.md:636-674, current-system-usability.md:82, drivability-assessment.md:145.
-- Reference: reference/by-topic/cpu-6809/motorola-mc6847-...-1984.docling/ (VDG datasheet); no Atom-specific extract exists.
+- Reference: MC6847 MOS Video Display Generator datasheet (Motorola, 1984); no Atom-specific extract exists.

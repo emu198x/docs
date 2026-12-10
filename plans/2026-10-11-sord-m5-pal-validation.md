@@ -71,7 +71,7 @@ qualification until the correction's continuation requirements are satisfied.
   The legacy limitation is reproduced, not merely inferred from serde fields.
 
 Primary observation record:
-`198x/reference/by-system/sord-m5/2026-pal-clock-observations.md`.
+the project's own PAL clock observations (unpublished)..
 Reference revision: MAME `9391e1eff80eb04abd58d48218a1d3b9643c1ea8`.
 The test BIOS SHA-1 is `ac042c4ae8272ad6abe09ae83492ef9a0026d0b2`;
 BASIC-I is `d11f7623919ee593e275e9f00f8a4acf7aed3cf5`, Dig Dug

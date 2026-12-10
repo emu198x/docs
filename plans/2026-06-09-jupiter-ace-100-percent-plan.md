@@ -159,5 +159,5 @@ Test count is accurate to state today: 22 Jupiter-Ace tests green (19 machine +
   FUSE 1351/1356; Ace uses IM1 so the IM0 gap is latent).
 - Reference: MAME `cantab/jupace.cpp` (the cited memory-map source);
   `emulators/zx-spectrum/.../jupiter.rom` (the in-tree 8 KB Forth ROM, md5
-  `db6efdfd82cebdfbb493d85b1a5efc3c`); `reference/by-system/jupiter-ace/`
+  `db6efdfd82cebdfbb493d85b1a5efc3c`); Jupiter Ace magazine coverage held by the project
   (magazines only — no datasheet extract present).

@@ -34,7 +34,7 @@ commits and defer pushing as already requested.
    runtime tests, strict affected-package Clippy, release build and ROM-backed
    waveform gate. Confirm the oracle checker rejects a corrupted observation.
 5. Record evidence first in
-   `reference/by-system/commodore-amiga/2026-paula-active-target-observations.md`
+   the project's own Paula observations (unpublished)
    using the isolated reference worktree; cite it from the existing Paula
    decision. Update this plan and commit the bounded work locally. Complete
    DMAL, physical register latency and analogue/PWM response stay out of scope.

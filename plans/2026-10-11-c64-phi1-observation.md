@@ -46,8 +46,8 @@ The runner returns failure for the mismatch and restores its temporary source
 fragment byte for byte. Nine parser/control checks pass, including a positive
 native result and rejection of missing/duplicate rows, short data, invalid
 bytes, a fabricated zero mismatch count and an unexpected process exit.
-Primary provenance is recorded at
-`reference/by-topic/vic-ii/2026-phi1-fetch-observations.md`. The staged corpus
+Primary provenance is recorded in
+the project's own VIC-II Phi1 observations (unpublished). The staged corpus
 commit is unresolved; individual sources and all guests are hash-pinned.
 No third-party guest/source bytes are included in the public evidence: raw
 measurement arrays, measurement-only binaries and original tools are retained.
