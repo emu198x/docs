@@ -6,7 +6,7 @@ The user approved this narrow scope; CGB and LYC/STAT timing stay separate.
 
 The prior diagnosis is in `../2026-11-05-kirby-first-divergence/`. The shared
 reference observation is committed in umbrella `198x` at `588b4fe4`:
-`reference/by-system/nintendo-gameboy/2026-final-scanline-ly-observations.md`.
+the project's own measurements (unpublished).
 This is pinned reference-emulator qualification, not a physical-device capture.
 
 `reference_ly.c` directly drives the unmodified SameBoy 1.0.3 DMG-B PPU,

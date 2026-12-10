@@ -27,7 +27,7 @@ reset dispatcher and flush boundaries before designing the saved output stages.
    the separate POKEY staged proposal remains pending approval.
 
 Exact files: adjacent `2026-10-11-pokey-reset-output/` harness additions, driver,
-capture, guards and evidence; umbrella `reference/by-system/atari-8bit/` note.
+capture, guards and evidence; the project's own measurements (unpublished).
 Reuse `2026-10-11-pokey-filter-timing/` reference extraction/scaffolding and the
 verified connected-borrow capture for source assembly.
 
@@ -80,7 +80,7 @@ captures rebuild with their existing mutations on full reproduction. Complete
 data is in `baseline.txt` and `connected.txt`; method and capture hashes are in
 their summaries. Extracted implementation stays in scratch.
 
-Primary observations are in `reference/by-system/atari-8bit/pokey-reset-output.md`.
+Primary observations are the project's own measurements (unpublished).
 The *Altirra Hardware Reference Manual*, pp. 108 and 442, and source distribution
 are available through [the author](https://www.virtualdub.org/altirra.html).
 The same-author agreement is not an independent physical capture. Analogue

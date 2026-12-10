@@ -22,7 +22,7 @@ clock/stage changes or snapshot version change.
 
 ## Work and verification
 
-1. Record the source interpretation under `reference/by-system/sega-sg-1000/`.
+1. Record the source interpretation in the project's reference notes (unpublished).
 2. Add original Z80 guest regressions in
    `crates/machine-sega-sg-1000/tests/controller_wiring.rs`. Check all 4,096
    two-controller states, both regions and all low-byte aliases, plus input

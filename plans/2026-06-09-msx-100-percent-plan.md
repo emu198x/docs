@@ -5,7 +5,7 @@ title: "plan: MSX1 to 100% — system timing, media breadth, peripherals, and th
 type: plan
 date: 2026-06-09
 system: docs/systems/microsoft/msx.md
-basis: code-grounded survey of machine-msx/runtime-msx/emu198x-msx + intel-8255 + shared-chip findings (TMS9918, AY-3-8910/8912, Z80), cross-checked against reference/by-system/msx, 2026-06-09
+basis: code-grounded survey of machine-msx/runtime-msx/emu198x-msx + intel-8255 + shared-chip findings (TMS9918, AY-3-8910/8912, Z80), cross-checked against the *MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984), 2026-06-09
 ---
 
 # MSX1 — road to 100%
@@ -41,7 +41,7 @@ The long poles:
 
 1. **System-specific: the M1 wait-state is missing.** The reference is explicit —
    the MSX inserts **one wait state in every M1 (opcode-fetch) cycle**, ~21% slower
-   than a bare Z80A (`reference/by-system/msx/msx-reference.md:140`). The Z80 core
+   than a bare Z80A (*MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984), §1.3.1). The Z80 core
    exposes a `wait` pin (`crates/zilog-z80/src/z80.rs:82-86,462-464`) but
    `machine-msx` never asserts it. Every program runs ~21% too fast; PSG software
    envelopes, cassette decode, and racing-the-beam effects drift. This is the
@@ -83,7 +83,7 @@ Effort key: **S** = hours · **M** = a few days · **L** = 1–2 weeks · **XL**
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **M1 wait-state** | **M** | Assert the Z80 `wait` pin during M1 fetch so the MSX runs at true speed (~21% slower than bare Z80A). The pin exists (`zilog-z80/src/z80.rs:82-86,462-464`); `machine-msx` must drive it per the M1 phase and re-budget `tstates_per_frame` if the budget is wall-clock-derived. Source: `reference/by-system/msx/msx-reference.md:140`. **This is the one confirmed MSX-owned correctness defect** — `tick_tstate` (`lib.rs:354-375`) runs the CPU with no contention. |
+| **M1 wait-state** | **M** | Assert the Z80 `wait` pin during M1 fetch so the MSX runs at true speed (~21% slower than bare Z80A). The pin exists (`zilog-z80/src/z80.rs:82-86,462-464`); `machine-msx` must drive it per the M1 phase and re-budget `tstates_per_frame` if the budget is wall-clock-derived. Source: *MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984), §1.3.1. **This is the one confirmed MSX-owned correctness defect** — `tick_tstate` (`lib.rs:354-375`) runs the CPU with no contention. |
 | **BIOS-boot CI gate via C-BIOS** | **S–M** | `bios_boot.rs` is `#[ignore]`-gated on a copyrighted BIOS that is not shipped, so boot is **never exercised in CI** (`bios_boot.rs:46`). The free GPL **C-BIOS** is already named as an accepted source (`bios_boot.rs:34`, `outstanding-work.md:1125`). Vendor C-BIOS into the asset layer and un-ignore the smoke so boot is a tracked, regression-guarded gate, not a hand-check. Highest verification leverage per hour. |
 | **Cartridge mapper auto-detection** | **S–M** | `load_media` hardwires `MapperType::Plain` for every cart (`runtime.rs:279-284`); only the CLI `--mapper` flag selects others (`script.rs:114-122`). The reference documents the "AB" header + size/bank-write heuristics (`formats.md:`ROM Header + Mapper Detection). Add header/size-based detection so dropping a Konami/ASCII MegaROM through the normal media path Just Works. Without it, every >32 KB cart loaded via `load_media` mis-maps. |
 | **System-doc + outstanding-work touch-up** | **S** | Record the M1-wait gap, the C-BIOS CI gate, and the absent cassette/disk in the status docs; `outstanding-work.md:1111-1158` lists joystick as "no input surface yet" but the joystick **is** wired (`lib.rs:294-331`, tested `lib.rs:682-706`) and drives Gradius (`drivability-assessment.md:275`) — correct that drift. |
@@ -169,8 +169,8 @@ only), and the **absent cassette/disk media stack**.
 - Shared chips (defects filed in their own plans): `crates/ti-tms9918/src/lib.rs`,
   `crates/gi-ay-3-8910/src/lib.rs`, `crates/gi-ay-3-8912/src/lib.rs`,
   `crates/zilog-z80/src/z80.rs`.
-- Reference: `reference/by-system/msx/msx-reference.md` (M1 wait `:140`, cassette
-  `:584-585,642,704`, disk `:736-752`, subslot/mapper-RAM `:699-700`),
-  `reference/by-system/msx/formats.md` (CAS `:244`, DSK `:336`, ROM header/mapper).
+- Reference: the *MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984), via the project's MSX reference notes
+  (unpublished), for the M1 wait, cassette, disk and subslot/mapper-RAM;
+  the project's MSX format notes (unpublished) for CAS, DSK and ROM header/mapper.
 - No `knowledge/systems/msx*` distillation and no `knowledge/chips/` TMS9918 doc
   exist yet (the latter flagged in the TMS9918 chip findings).

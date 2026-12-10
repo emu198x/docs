@@ -5,7 +5,7 @@ title: "plan: Atari 800XL to 100% — disk/SIO media, cartridge banking, chip-ac
 type: plan
 date: 2026-06-09
 system: docs/systems/atari/atari-800xl.md
-basis: code-grounded survey of machine-/runtime-/emu198x-atari-800xl + atari-antic/gtia/pokey + mos-6502 + mos-pia-6520, live test runs, cross-checked against reference/by-system/atari-8bit, 2026-06-09. Shared-chip (ANTIC/GTIA/POKEY/6502) findings supplied by prior chip assessments and referenced, not re-derived.
+basis: code-grounded survey of machine-/runtime-/emu198x-atari-800xl + atari-antic/gtia/pokey + mos-6502 + mos-pia-6520, live test runs, cross-checked against *Mapping the Atari* (Ian Chadwick, revised edition, 1985) and *De Re Atari* (Atari, 1982), 2026-06-09. Shared-chip (ANTIC/GTIA/POKEY/6502) findings supplied by prior chip assessments and referenced, not re-derived.
 ---
 
 # Atari 800XL — road to 100%
@@ -147,5 +147,5 @@ rather than asserted.
 - Binary + capture: `crates/emu198x-atari-800xl/src/{main.rs,script.rs}` (`--audio-capture` `script.rs:242`).
 - Chips (depth tier, shared with 5200): `crates/atari-antic/src/lib.rs` (HSCROL/VSCROL, mode 3, NMIST), `crates/atari-gtia/src/{lib.rs,palette.rs}` (PRIOR, $D014, GR.10), `crates/atari-pokey/src/lib.rs` (distortion `:976–994`, 16-bit `:821–866`, SIO `:108–116`).
 - Tests: `crates/machine-atari-800xl/tests/{basic_boot_probe.rs,os_boot.rs}` (all `#[ignore]`, ROM-gated), in-crate unit tests `lib.rs:591–760` (16 pass).
-- Reference: `reference/by-system/atari-8bit/{atari-8bit-reference.md,mappingtheatari.md}`; emulators `emulators/atari/` (Altirra/atari800 as audio + SIO oracle); solution record `docs/solutions/atari-800xl-sio-disk-boot-to-basic.md`.
+- Reference: *Mapping the Atari* (Ian Chadwick, revised edition, 1985) and *De Re Atari* (Atari, 1982), as digested in the project's Atari 8-bit reference notes (unpublished); emulators `emulators/atari/` (Altirra/atari800 as audio + SIO oracle); solution record `docs/solutions/atari-800xl-sio-disk-boot-to-basic.md`.
 

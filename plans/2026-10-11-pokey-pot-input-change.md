@@ -17,7 +17,7 @@ No production changes or new saved state are included.
    191; state the remaining combined SKCTL/input and physical-phase limits.
 
 Files: adjacent capture.py, driver.cpp, test_capture.py, baseline.txt.gz and
-summary.json; umbrella reference/by-system/atari-8bit/pokey-pot-input-change.md.
+summary.json; the project's own measurements (unpublished).
 Reference source is read-only and extracted only in scratch.
 
 ## Results
@@ -82,7 +82,7 @@ Avery Lee, *Altirra Hardware Reference Manual*, printed pp. 129–132,
 [original distribution](https://www.virtualdub.org/altirra.html), and original
 POKEY source. The manual and implementation share an author; this is not new
 hardware measurement. The primary note is
-`reference/by-system/atari-8bit/pokey-pot-input-change.md` in the umbrella.
+the project's own measurements (unpublished).
 Original chip/wrap helper identities are pinned. The original setter and
 assembled capture identities are recorded in `summary.json`. Original source
 is extracted only in scratch; the complete observations are gzip text.

@@ -25,7 +25,8 @@ The circuit authority is Ben Boldt's die-derived schematic, revision
 `2f592e68c60097b93c27b15dcdeebf676b10dc0b`, PDF pages 21 and 23:
 mode-dependent input wiring feeds ten-bit latches, and mode changes select
 output passthrough bits without rewriting those latches. The primary note is
-`reference/by-topic/nes-mappers/2026-mmc5-chr-register-observations.md`.
+the project's own measurements (unpublished), which cites the NESdev wiki page "MMC5"
+<https://www.nesdev.org/wiki/MMC5>.
 
 ## Proposed design
 

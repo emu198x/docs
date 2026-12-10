@@ -16,10 +16,10 @@ added or published.
 | `machine-atari-130xe-pal` | `atari-130xe-pal` | 130XE PAL, extended RAM controller |
 
 The extra controller and independent CPU/ANTIC PORTB banking make the 130XE
-more than a RAM-fit profile. Source anchors are the umbrella's
-`reference/by-system/atari-8bit/completeandessentialmapforthexlxepartii.txt`,
-printed pages 288–289, and the NTSC/PAL section of
-`1982-atari-400-800-hardware-manual.txt`. The former has OCR/table errors;
+more than a RAM-fit profile. Source anchors are the
+*Complete and Essential Map for the XL/XE, Part II*,
+printed pages 288–289, and the NTSC/PAL section of the
+*Atari 400/800 Hardware Manual* (Atari, 1982). The former has OCR/table errors;
 retain the existing tested bit mapping and consult the read-only Altirra and
 Atari800 implementations for precedent. No chip, timing or banking algorithm
 redesign is part of this ownership extraction.

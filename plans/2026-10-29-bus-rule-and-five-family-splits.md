@@ -264,7 +264,7 @@ its current snapshot/input/query concerns and both family runtime consumers.
 Update workspace/lock manifests and machine/evidence IDs, then regenerate and
 check status pages. No machine depends on another machine.
 
-Source anchors are `reference/by-system/sega-master-system/sms-reference.md`,
+Source anchors are the SMS Power! technical documentation (smspower.org),
 the Mark III software reference and the compendium, with Genesis Plus GX's
 `core/system.c`, `core/io_ctrl.c`, `core/cart_hw/sms_cart.c` and MAME's
 `src/mame/sega/sms.cpp` as implementation precedent. This extraction changes
@@ -304,9 +304,10 @@ Before extraction freeze all four profiles and a Dragon 64 native-mode case:
 whole envelope/state and full continued frame/audio/time, including SAM phase,
 PIA interrupt/keyboard/joystick state, Dragon 64 ACIA and available tape/disc
 state. Preserve current restore/reset and serial regressions. Source anchors
-are `reference/by-system/dragon-32/1983-inside-the-dragon.md`,
-`dragon32-reference.md`, and the CoCo technical/service references in
-`reference/by-system/tandy-coco/`; XRoar and MAME are implementation precedent.
+are Smeed and Sommerville's *Inside the Dragon* (Addison-Wesley, 1983),
+and the CoCo technical/service references (*TRS-80 Color Computer Technical
+Reference Manual*, Radio Shack / Tandy, 1981, and the Tandy service manual for
+the Color Computer 3); XRoar and MAME are implementation precedent.
 
 After extraction, rerun matched Dragon firmware and both CoCo ROM sets:
 Color BASIC 1.2/1.3 plus Extended Color BASIC 1.1 must reach `OK` and execute

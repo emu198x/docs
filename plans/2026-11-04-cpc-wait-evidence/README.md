@@ -68,9 +68,8 @@ firmware, not from relabelling old save bytes. No copyrighted ROM is published.
 
 ## References and limits
 
-- The original CPC464 Firmware guide, printed p. 1.2, describes synchronized
-  memory accesses and M-cycle stretching. Its extract and source provenance
-  are held in the umbrella `reference/by-system/amstrad-cpc/`.
+- The original CPC464 Firmware guide (AMSOFT, 1984), printed p. 1.2, describes synchronized
+  memory accesses and M-cycle stretching.
 - Longshot's [CRTC Compendium 1.11](https://shaker.logonsystem.eu/ACCC1.11-EN.pdf),
   printed pp. 31, 282, 286 and 290, provides I/O diagrams and instruction/WAIT
   discussion. The former 1.10 download URL now returns HTML; it was not treated

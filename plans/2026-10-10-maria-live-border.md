@@ -79,8 +79,8 @@ suite. `packages-green.log` is the complete corrected package run.
 
 ## Sources and reproduction
 
-Primary reference: `reference/by-system/atari-7800/atari-7800-reference.md`,
-section 9b, derived from Atari's software guide. Implementation precedent:
+Primary reference: the *7800 Software Guide* (Atari),
+its CTRL and MSTAT register descriptions. Implementation precedent:
 Atari7800_MiSTer revision `29aaacbbed127c670972c8a0a950ca82dc87e5df`,
 `rtl/Maria/line_ram.sv` lines 50–66 (live background versus black border), and
 `rtl/Maria/maria.sv` lines 126 and 242 (colour-kill mask and CTRL.BC wiring).

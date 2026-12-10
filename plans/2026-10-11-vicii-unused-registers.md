@@ -23,7 +23,7 @@ only compare unused addresses to each other, so cannot detect this error.
 4. Correct issue 1630's completed mode/fetch/light-pen items and record the
    separate unresolved colour-RAM bus problem with source-backed boundaries.
 
-Provenance: `reference/by-topic/vic-ii/vic-ii-registers.md`, register map;
+Provenance: *MOS 6567 VIC-II Preliminary Datasheet* (MOS Technology), register map;
 Christian Bauer, *The MOS 6567/6569 video controller (VIC-II) and its
 application in the Commodore 64*, register reference; VICE 3.10
 `viciisc/vicii-mem.c`, unused cases in `vicii_read`. Native VICE is implementation

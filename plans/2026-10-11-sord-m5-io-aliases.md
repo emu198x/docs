@@ -18,8 +18,8 @@ is needed: use the complete existing device blocks in the decoder.
 
 ## Steps and verification
 
-1. Capture primary-source provenance and a reviewed summary under
-   `reference/by-system/sord-m5/`. Preserve the scan hash and provenance;
+1. Capture primary-source provenance and a reviewed summary in the
+   project's reference notes (unpublished). Preserve the scan hash and provenance;
    distinguish the manual's canonical ports from schematic-derived aliases.
 2. Add `crates/machine-sord-m5/tests/io_aliases.rs`. Original ROM-slot
    guests execute real Z80 IN/OUT instructions. Exercise all CTC aliases,

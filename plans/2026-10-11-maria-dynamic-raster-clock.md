@@ -96,8 +96,8 @@ or a revision-matched timing observation.
 The source is the pinned
 [GCC layout archive](https://7800.8bitdev.org/images/0/06/GCC_MARIA_Chip_Layout_and_Netlist_Artifacts.zip).
 Source hashes are retained in the comparison files. Primary observations are
-recorded in the umbrella's
-`reference/by-system/atari-7800/gcc-maria-layout-evidence.md`.
+recorded in the project's own measurements (unpublished), which parse the GDSII
+stream in the GCC archive under Calma's *GDSII Stream Format, Release 5.1* (August 1984).
 
 The pre-fix staged helper comes from docs commit
 `f3d40bf6a46b1bc2022fbb4c8a35c582d24d9223`; its exact file hash is in
