@@ -182,7 +182,7 @@ correct, so it is not a visible gap. This is a different world from the old
   format-EA fixtures exist anywhere — that hole is how the AGA full-format `lea`
   bug survived a "100%" claim.
 - WB 1.2/1.3 golden boot tests (OCS); WB 3.1 AGA desktop (hand-verified).
-- The project's Amiga deep-dive notes (unpublished; Paula, Kickstart, MFM, …), which rest on the *Amiga Hardware Reference Manual* (Commodore, 3rd edition) and the Amiga ROM Kernel Reference Manuals.
+- The project's Amiga deep-dive notes (unpublished; Paula, Kickstart, MFM, …), which draw chiefly on the *Amiga Hardware Reference Manual*, third edition (Commodore-Amiga, Addison-Wesley, 1991).
 - Reference emulators: vAmiga, WinUAE, fs-uae, Minimig-AGA (`emulators/amiga/`).
 
 ## Timing & cycle-accuracy
