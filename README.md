@@ -38,7 +38,7 @@ Some documents here carry screenshots taken while developing and verifying the e
 
 Where a document embeds such a capture, the surrounding text names what is on screen. This repo does not distribute ROMs, disks, tapes or cartridges. Anything a rights-holder would prefer removed comes down on request.
 
-See [`198x/decisions/publishing-third-party-imagery.md`](https://github.com/stevehill1981/198x) for the family-wide rules this follows.
+See the umbrella decision record on publishing third-party imagery (private) for the family-wide rules this follows.
 
 ## Agent context
 
