@@ -62,7 +62,7 @@ The long pole is **not** one hard rewrite. It is the **sum of three medium effor
 
 The CPU is at the ceiling (shared `mos-6502`, NMOS variant, Tom Harte
 2,560,000/2,560,000 — see the shared-chip finding) and the Oric does not even use NMI
-(`oric-reference.md:866`), so there is **no CPU work** on the road to 100%. The
+(per the project's Oric reference notes, unpublished), so there is **no CPU work** on the road to 100%. The
 shared AY core carries four chip-level defects (envelope 2× rate, noise 2× rate,
 alternating shapes never reverse, hold-shape final level) — tracked at the chip level,
 not re-filed here; they hit every AY consumer equally.
@@ -101,10 +101,10 @@ complete" value.
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **ULA cycle-stealing / CPU contention** | **L** | The Oric ULA gates the CPU off the bus on the dot cycles it reads screen + charset RAM, more aggressively in HIRES (`oric-reference.md:872-876`). The machine ticks the CPU a flat 64 cycles/line (`CYCLES_PER_LINE`, `lib.rs:96`) with no contention. Timing-sensitive software (cycle-counted raster effects) runs at the wrong speed. Build against Oricutron's contention model. |
-| **50/60 Hz per-row sync attributes** | **M** | Attrs 24-31 switch the vertical sync divider per row (`oric-reference.md:269-275, 314-321`). Unmodelled — `apply_serial_attribute` drops them. The visible artefact (partial roll / deliberate rolling-bar effects) must be rendered, not collapsed to a clean frame. |
-| **Per-line attribute state to the silicon model** | **M** | Promote the ad-hoc ink/paper locals into the full per-row latch (ink, paper, charset, double-height, flash, 50/60 Hz) that resets at hsync, per `oric-reference.md:877-881`. Folds the Tier-A rendering additions and the 50/60 Hz item into one coherent state machine. |
-| **Real bit-banged tape (CB1/CB2) + tape SAVE** | **M** | Replace the Tier-A direct-injection TAP load with the real VIA CB1-read / CB2-write bit-banged path gated by the PB3 motor relay (`oric-reference.md:906-911`), and add the SAVE write-back. Needed for protected tapes and for accuracy; rides the disk/tape write-back decision pattern. |
+| **ULA cycle-stealing / CPU contention** | **L** | The Oric ULA gates the CPU off the bus on the dot cycles it reads screen + charset RAM, more aggressively in HIRES (Mike Brown, *The Oric 1/Atmos Unofficial ULA Guide*, v1.02, 1996). The machine ticks the CPU a flat 64 cycles/line (`CYCLES_PER_LINE`, `lib.rs:96`) with no contention. Timing-sensitive software (cycle-counted raster effects) runs at the wrong speed. Build against Oricutron's contention model. |
+| **50/60 Hz per-row sync attributes** | **M** | Attrs 24-31 switch the vertical sync divider per row (Peter Lupton & Frazer Robinson, *The Oric Atmos Handbook*, Century Communications, 1984, attribute table; Mike Brown, *The Oric 1/Atmos Unofficial ULA Guide*, v1.02, 1996). Unmodelled — `apply_serial_attribute` drops them. The visible artefact (partial roll / deliberate rolling-bar effects) must be rendered, not collapsed to a clean frame. |
+| **Per-line attribute state to the silicon model** | **M** | Promote the ad-hoc ink/paper locals into the full per-row latch (ink, paper, charset, double-height, flash, 50/60 Hz) that resets at hsync, per Mike Brown, *The Oric 1/Atmos Unofficial ULA Guide*, v1.02, 1996. Folds the Tier-A rendering additions and the 50/60 Hz item into one coherent state machine. |
+| **Real bit-banged tape (CB1/CB2) + tape SAVE** | **M** | Replace the Tier-A direct-injection TAP load with the real VIA CB1-read / CB2-write bit-banged path gated by the PB3 motor relay (*Service Manual for the Oric-1 and Oric Atmos Microcomputers*, Oric Products International, 1984), and add the SAVE write-back. Needed for protected tapes and for accuracy; rides the disk/tape write-back decision pattern. |
 
 ## Tier C — Audio fidelity (Oric share of shared-AY work)
 
@@ -117,17 +117,17 @@ complete" value.
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **Oric-1 v1.0 ROM profile** | **S** | The `Model::Oric1` profile exists (`profiles.rs`) but is wired identically to the Atmos aside from RAM size. v1.0 has relocated system variables and a different screen base (`oric-reference.md:765-781`); some v1.0-specific software and its famous bugs need the real v1.0 ROM image + the variant's memory-variable layout. |
-| **Microdisc 3" floppy** | **L–XL** | WD1793 controller + the Sedoric/Stratsed DOS ROM that overlays the internal `$C000-$FFFF` ROM via the expansion-bus ROM-disable signal (`oric-reference.md:538-558`). The dominant French software-distribution medium. Needs a `.dsk` format crate + the ROM-overlay catch. |
+| **Oric-1 v1.0 ROM profile** | **S** | The `Model::Oric1` profile exists (`profiles.rs`) but is wired identically to the Atmos aside from RAM size. v1.0 has relocated system variables and a different screen base (Bob Maunder, *The Oric-1 Companion*, LINSAC, 1983); some v1.0-specific software and its famous bugs need the real v1.0 ROM image + the variant's memory-variable layout. |
+| **Microdisc 3" floppy** | **L–XL** | WD1793 controller + the Sedoric/Stratsed DOS ROM that overlays the internal `$C000-$FFFF` ROM via the expansion-bus ROM-disable signal (per the project's Oric reference notes, unpublished). The dominant French software-distribution medium. Needs a `.dsk` format crate + the ROM-overlay catch. |
 | **Atmos RAM-under-ROM banking** | **M** | 64 KB is allocated and writes already land in RAM under ROM (`mem_write`, `lib.rs:257-262`; `writes_go_to_ram_under_rom_on_atmos` test), but exposing the RAM at `$C000-$FFFF` for reads (the expansion ROM-disable) is unmodelled (`outstanding-work.md:177-181`). Needed by Microdisc and advanced software. |
-| **Telestrat** | **XL** | Bank-switched 64 KB, a second 6522 VIA, a 6551 ACIA, the WD1772, three cartridge ROM slots, and the Stratoric Atmos-compatibility ROM (`oric-reference.md:562-586`). A separate, larger undertaking; France-only, ~6000 units. Completionist tail. |
+| **Telestrat** | **XL** | Bank-switched 64 KB, a second 6522 VIA, a 6551 ACIA, the WD1772, three cartridge ROM slots, and the Stratoric Atmos-compatibility ROM (the Telestrat Hardware Manual, Eureka, in French; and the Defence-Force.org Oric community documentation). A separate, larger undertaking; France-only, ~6000 units. Completionist tail. |
 
 ## Done as part of this plan (free, ~half a day)
 
 Doc + status drift corrected. `outstanding-work.md:185-187` claimed display "runs
 end-of-frame" — the code renders per-scanline as the beam scans (`run_frame`,
 `lib.rs:192-200`; the `render_scanline_reads_its_own_character_row` test proves it).
-The reference doc's AY pin map (`oric-reference.md:397`, "PB7=BDIR, PB6=BC1") is
+The AY pin map in the project's Oric reference notes (unpublished), "PB7=BDIR, PB6=BC1", is
 wrong — MAME `oric.cpp:325-334` and the machine both use **CA2/CB2** — and the
 reference should be corrected at the primary-library level. The machine's own
 `process_ay_bus` `(BDIR,BC1)` naming is additionally inverted vs the silicon read/

@@ -147,7 +147,7 @@ System-doc and reference-layer touch-ups surfaced while surveying:
 - **No reference-layer / knowledge distillation for the Einstein.** The primary
   library has only the project's Einstein magazine notes (unpublished) — no
   datasheet, service manual, or hardware distillation — and there is no
-  `knowledge/systems/einstein` doc. The entire system spec is sourced from
+  Einstein entry in the project's local working notes (since retired). The entire system spec is sourced from
   MAME's `tatung/einstein.cpp` (`lib.rs:38-39`; `einstein.md:66-69`). Accuracy
   work here is unanchored to a primary-source distillation; flag for the
   knowledge layer. (Mirrors the TMS9918 reference-gap finding.)
