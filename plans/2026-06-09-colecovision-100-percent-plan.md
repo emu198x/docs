@@ -85,7 +85,7 @@ crate and benefits all consumers. **Do not file CV-specific chip issues for thes
 | **TMS9918A mid-frame backdrop (VR7)** | inherited | Border backdrop painted once per frame (`ti-tms9918/src/lib.rs:465-468`); raster-bar/split border effects render one frame late. |
 | **TMS9918A per-line sprite re-evaluation** | inherited | Sprites evaluated once at dot 0 (`ti-tms9918/src/lib.rs:338-340`); mid-line VR1 / sprite-table writes not reflected. This subsumes the old `outstanding-work.md` "scanline-batched render" CV note. |
 | **SN76489 N=0 period clamp** | inherited | `tick()` reloads tone counter with period 0 instead of clamping to 1 (`ti-sn76489/src/lib.rs:189-194`), doubling frequency; the CV hardwires `Sn76489::new(3_579_545)` (`machine-coleco-colecovision/src/lib.rs:209`) and is affected. |
-| **TMS9918A primary-source distillation** | inherited | No `knowledge/chips/` doc and no distillation in the project's reference notes (unpublished) for the TMS9918 backing 7 systems (only a thin segaretro web mirror). CV accuracy work is unanchored until this exists. |
+| **TMS9918A primary-source distillation** | inherited | No TMS9918 entry in the project's local working notes (since retired) and no distillation in the project's reference notes (unpublished) for the TMS9918 backing 7 systems (only a thin segaretro web mirror). CV accuracy work is unanchored until this exists. |
 
 ## Tier C — Peripherals breadth
 
@@ -140,5 +140,5 @@ work and no PSG gaps — note the mismatch.
 - Headless binary: `crates/emu198x-colecovision/src/{main.rs,script.rs,mcp.rs,mcp_tools.rs}` (region-flag exposure unverified).
 - Tests: `crates/machine-coleco-colecovision/src/lib.rs:458-563` (8 unit tests, all pass), `crates/machine-coleco-colecovision/tests/bios_boot.rs` (gated `#[ignore]`, needs real BIOS), `crates/runtime-coleco-colecovision/src/profiles.rs:93-117` (2 tests).
 - Shared chips: `crates/ti-tms9918/src/lib.rs`, `crates/ti-sn76489/src/lib.rs` (see shared-chip findings — fixes land here, benefit 7 / 6 systems).
-- Reference: the *SN76489AN* data sheet (Texas Instruments) and the SMS Power! SN76489 development documentation (SN76489 primary). **No TMS9918 primary distillation** — only the Sega Retro page "TMS9918" <https://segaretro.org/TMS9918> and smspower mirrors; no `knowledge/chips/` TMS9918 doc.
+- Reference: the *SN76489AN* data sheet (Texas Instruments) and the SMS Power! SN76489 development documentation (SN76489 primary). **No TMS9918 primary distillation** — only the Sega Retro page "TMS9918" <https://segaretro.org/TMS9918> and smspower mirrors; no TMS9918 entry in the project's local working notes (since retired).
 

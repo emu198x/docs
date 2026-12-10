@@ -48,9 +48,9 @@ The long poles:
    clearest MSX-owned correctness defect.
 
 2. **System-specific: no cassette and no disk.** The reference documents both (CAS
-   FSK tape, `formats.md:244`; FAT12 DSK 720K, `formats.md:336` + `msx-reference.md:736`),
+   FSK tape, per the project's MSX format notes (unpublished); FAT12 DSK 720K, per the *MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984)),
    and the cassette is bit-banged through PPI port C bits 4-5
-   (`msx-reference.md:584-585`) — but `machine-msx` wires neither. No
+   (*MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984)) — but `machine-msx` wires neither. No
    `format-microsoft-msx-*` crate exists; `load_media` accepts only cartridges
    (`runtime.rs:276-296`). A huge slice of the MSX library is disk- and tape-only.
 
@@ -85,15 +85,15 @@ Effort key: **S** = hours · **M** = a few days · **L** = 1–2 weeks · **XL**
 |------|--------|-------|
 | **M1 wait-state** | **M** | Assert the Z80 `wait` pin during M1 fetch so the MSX runs at true speed (~21% slower than bare Z80A). The pin exists (`zilog-z80/src/z80.rs:82-86,462-464`); `machine-msx` must drive it per the M1 phase and re-budget `tstates_per_frame` if the budget is wall-clock-derived. Source: *MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984), §1.3.1. **This is the one confirmed MSX-owned correctness defect** — `tick_tstate` (`lib.rs:354-375`) runs the CPU with no contention. |
 | **BIOS-boot CI gate via C-BIOS** | **S–M** | `bios_boot.rs` is `#[ignore]`-gated on a copyrighted BIOS that is not shipped, so boot is **never exercised in CI** (`bios_boot.rs:46`). The free GPL **C-BIOS** is already named as an accepted source (`bios_boot.rs:34`, `outstanding-work.md:1125`). Vendor C-BIOS into the asset layer and un-ignore the smoke so boot is a tracked, regression-guarded gate, not a hand-check. Highest verification leverage per hour. |
-| **Cartridge mapper auto-detection** | **S–M** | `load_media` hardwires `MapperType::Plain` for every cart (`runtime.rs:279-284`); only the CLI `--mapper` flag selects others (`script.rs:114-122`). The reference documents the "AB" header + size/bank-write heuristics (`formats.md:`ROM Header + Mapper Detection). Add header/size-based detection so dropping a Konami/ASCII MegaROM through the normal media path Just Works. Without it, every >32 KB cart loaded via `load_media` mis-maps. |
+| **Cartridge mapper auto-detection** | **S–M** | `load_media` hardwires `MapperType::Plain` for every cart (`runtime.rs:279-284`); only the CLI `--mapper` flag selects others (`script.rs:114-122`). The reference documents the "AB" header + size/bank-write heuristics (the project's MSX reference notes (unpublished), ROM header and mapper detection). Add header/size-based detection so dropping a Konami/ASCII MegaROM through the normal media path Just Works. Without it, every >32 KB cart loaded via `load_media` mis-maps. |
 | **System-doc + outstanding-work touch-up** | **S** | Record the M1-wait gap, the C-BIOS CI gate, and the absent cassette/disk in the status docs; `outstanding-work.md:1111-1158` lists joystick as "no input surface yet" but the joystick **is** wired (`lib.rs:294-331`, tested `lib.rs:682-706`) and drives Gradius (`drivability-assessment.md:275`) — correct that drift. |
 
 ## Tier B — System media + peripherals (the bulk)
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **Cassette — CAS load + PPI bit-bang** | **L** | The MSX reads/writes tape by bit-banging PPI port C (CASON bit 4 motor, CASW bit 5 write) and reading the cassette input through PSG port A bit 6 (`msx-reference.md:584-585,642`). Today `io_write` ignores those bits and `io_read` never presents the cassette line (`lib.rs:444-454,470-489`). Add a CAS reader (FSK, `formats.md:244`), a tape transport paced by the motor bit, and the read-line feed. Whole genres of MSX software are tape-only. |
-| **Disk — FAT12 DSK + FDC + disk-BIOS cartridge** | **XL** | A floppy interface is a cartridge-plus-ROM expansion: an FDC (WD2793 or µPD765) plus a disk-BIOS ROM that hooks `PHYDIO`/`FORMAT` (`msx-reference.md:736-752`). The fleet already has `nec-upd765a` and `western-digital-wd1770` chip crates and a `format-amstrad-dsk` to learn from — but no MSX disk-BIOS cart, no `format-microsoft-msx-dsk`, and no `MediaKind::Disk` slot in the MSX profile (`profiles.rs:80-95` only declares two cartridge slots). The 720K 3.5" FAT12 image is what virtually all surviving MSX disk software uses (`msx-reference.md:752`). The single largest breadth item. |
+| **Cassette — CAS load + PPI bit-bang** | **L** | The MSX reads/writes tape by bit-banging PPI port C (CASON bit 4 motor, CASW bit 5 write) and reading the cassette input through PSG port A bit 6 (*MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984)). Today `io_write` ignores those bits and `io_read` never presents the cassette line (`lib.rs:444-454,470-489`). Add a CAS reader (FSK, per the project's MSX format notes (unpublished)), a tape transport paced by the motor bit, and the read-line feed. Whole genres of MSX software are tape-only. |
+| **Disk — FAT12 DSK + FDC + disk-BIOS cartridge** | **XL** | A floppy interface is a cartridge-plus-ROM expansion: an FDC (WD2793 or µPD765) plus a disk-BIOS ROM that hooks `PHYDIO`/`FORMAT` (*MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984)). The fleet already has `nec-upd765a` and `western-digital-wd1770` chip crates and a `format-amstrad-dsk` to learn from — but no MSX disk-BIOS cart, no `format-microsoft-msx-dsk`, and no `MediaKind::Disk` slot in the MSX profile (`profiles.rs:80-95` only declares two cartridge slots). The 720K 3.5" FAT12 image is what virtually all surviving MSX disk software uses (the project's MSX reference notes (unpublished)). The single largest breadth item. |
 | **PPI port C — click / CAPS LED / cassette outputs** | **S–M** | The 1-bit keyboard click and CAPS-lamp drive through PPI port C (module doc `lib.rs:60`) but `machine-msx` only consumes port C bits 0-3 for the keyboard row (`lib.rs:444-454`, `intel-8255/src/lib.rs:78-82`). Surface the click as audio and the CAPS state for the host; rides the cassette work. |
 | **Full live snapshot** | **M** | Snapshot is bootstrap-only — it persists BIOS/cart bytes + time, **not** live CPU/VDP/PSG/PPI/RAM (`snapshot.rs:1-7` self-admits "replay from a known starting point"). A real save-state needs `machine-msx` to grow an `MsxSnapshot` (the file flags this as the follow-up). Shared deferral pattern across the TMS9918 family (`outstanding-work.md:1148`). |
 
@@ -114,9 +114,9 @@ re-check the M1-wait change forces.
 
 | Item | Effort | Notes |
 |------|--------|-------|
-| **Rarer cartridge mappers** | **M–L** | The five wired mappers (`lib.rs:108-122`) cover the bulk, but the long tail — R-Type/Konami-wired-logic variants, ASCII16+SRAM (battery saves), Panasonic, MegaRAM (Brazilian, `msx-reference.md:700`) — needs per-mapper work plus battery-RAM persistence (which no MSX path has today). |
+| **Rarer cartridge mappers** | **M–L** | The five wired mappers (`lib.rs:108-122`) cover the bulk, but the long tail — R-Type/Konami-wired-logic variants, ASCII16+SRAM (battery saves), Panasonic, MegaRAM (Brazilian, per the project's MSX reference notes (unpublished)) — needs per-mapper work plus battery-RAM persistence (which no MSX path has today). |
 | **Subslot expansion** | **M** | Writes to `$FFFF` (slot 3 in page 3) expand each primary slot into 4 subslots; recognised-but-disabled (`lib.rs:45-48`). MSX1 mostly doesn't need it, but some expanded MSX1 machines and the disk-BIOS-in-a-subslot layout do. |
-| **Memory-mapper RAM (>64 KB)** | **M** | Ports `$FC`–`$FF` set 16 KB segment numbers; BIOS detects size by write-read-back (`msx-reference.md:699`). MSX1-relevant for larger-RAM machines; precondition for some disk/MSX-DOS setups. |
+| **Memory-mapper RAM (>64 KB)** | **M** | Ports `$FC`–`$FF` set 16 KB segment numbers; BIOS detects size by write-read-back (*MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984)). MSX1-relevant for larger-RAM machines; precondition for some disk/MSX-DOS setups. |
 | **Printer + second floppy + RTC** | **S–M** each | Printer via PPI port C, second disk drive, and the clock-IC are completeness items on the very edge of MSX1 scope. |
 
 ## Done as part of this plan (free, ~half a day)
@@ -172,5 +172,5 @@ only), and the **absent cassette/disk media stack**.
 - Reference: the *MSX Technical Data Book* (Sony / Microsoft / ASCII, 1984), via the project's MSX reference notes
   (unpublished), for the M1 wait, cassette, disk and subslot/mapper-RAM;
   the project's MSX format notes (unpublished) for CAS, DSK and ROM header/mapper.
-- No `knowledge/systems/msx*` distillation and no `knowledge/chips/` TMS9918 doc
+- No MSX distillation and no TMS9918 entry in the project's local working notes (since retired)
   exist yet (the latter flagged in the TMS9918 chip findings).

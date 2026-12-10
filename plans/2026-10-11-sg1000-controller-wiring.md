@@ -34,7 +34,7 @@ clock/stage changes or snapshot version change.
    ports separately from alias tests supported by the hardware schematic/Ares.
 4. Correct the two read branches and module comments. Run machine/runtime
    tests, Clippy and formatting. Publish exact-head CI before merge.
-5. Write `knowledge/systems/sega-sg-1000/overview.md` under the current schema,
+5. Write a current SG-1000 note in the project's local working notes (since retired) under the current schema,
    citing source functions, primary-library provenance, the SC-3000 catalogue
    entry and explicit unsupported variants. Capture only these additions in
    the private umbrella; update public system docs only where verified.
@@ -69,7 +69,7 @@ See `ci-evidence.json` in the capture bundle.
 
 The private distillation, index/log and reviewed source note are committed in
 local umbrella `24b4fbcc` (not pushed). The current schema uses
-`knowledge/systems/sega-sg-1000/overview.md`, rather than the issue's old
+the project's local working notes (since retired), rather than the issue's old
 flat-file suggestion. It cites the library, machine functions, runtime
 profiles/snapshots and the SC-3000 canonical-catalogue entry.
 

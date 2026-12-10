@@ -21,7 +21,7 @@ Their SHA-1 values match the independent MAME manifest in
 | `basic11b.rom` | `9451a1a09d8f75944dbd6f91193fc360f1de80ac` |
 
 Keyboard-entered `PRINT ASC(STR$(1))` returns 2 on BASIC 1.0 and 32 on
-BASIC 1.1. The *Oric-1 Companion*, STR$ entry (LINSAC), documents
+BASIC 1.1. Bob Maunder's *The Oric-1 Companion* (LINSAC, 1983), STR$ entry, documents
 the unwanted initial control character for nonnegative values. Preserve
 this ROM behaviour rather than patching it in the emulator.
 
