@@ -207,7 +207,7 @@ wire the missing consumers** — not new architecture.
    - **svi-328** — ✅ *wired 2026-06-05 from MAME `svi318.cpp`.* Both sticks read
      at once: directions on PSG port A (P1 low nibble, P2 high nibble) and fire
      buttons on PPI port A bits 4-5, all active low. MAME is the primary source
-     where `reference/by-system/` has no pin map — the proven pattern for the
+     where the project's reference notes (unpublished) have no pin map — the proven pattern for the
      rest of this group.
    - **sord-m5** — ✅ *wired 2026-06-05 from MAME `m5.cpp`.* Both sticks'
      directions at I/O `$37`, **active high**, no fire line (buttons are on the

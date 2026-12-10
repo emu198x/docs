@@ -33,10 +33,9 @@ PDF 4 / printed parts 1, identify PAL/NTSC boards, 8372, 8362 Denise, Buster
 U800 and MSM6242B U801. Service update issue 25, item 25/3-2.1, PDF 43, records
 the rev-6 factory 1 MiB jumper configuration.
 
-Primary sources live in `reference/by-system/commodore-amiga/` under
-`a500-service-manual-pn-314981-04-oct-1990-text`,
-`a2000-system-schematics-rev-6-pn-314135-02-1989-08`,
-`amiga-an-update-for-the-service-technician` and `a1000-service-manual`.
+Primary sources are Commodore's *A500 Service Manual* (PN 314981-04, October
+1990), *A2000 System Schematics, Revision 6* (PN 314135-02, August 1989),
+*Amiga: An Update for the Service Technician* and the *A1000 Service Manual*.
 WinUAE supplies implementation precedent, rather than primary prose authority.
 
 These owners do not qualify every PCB or chip population. Earlier German

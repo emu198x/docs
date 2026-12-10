@@ -124,7 +124,7 @@ AY-3-8910 + WD1770 floppy (`western-digital-wd1770` crate).
 
 - **Tatung EINSTEIN TC01 Service Manual, 70pp** (indexed and OCR'd 2026-08-21) —
   the manufacturer's own circuit description. Claim-by-claim status in
-  [`reference/by-system/tatung-einstein/verification.md`][ver]: 50 claims, with
+  the project's own verification notes (unpublished): 50 claims, with
   each marked verified, corroborated, contradicted or unsourced.
 - MAME `tatung/einstein.cpp` — `$24` ROM toggle, WD1770 at `$18-$1B`, INDEX pulse,
   AY-port keyboard. MOS v1.2 → `Ready`.
@@ -139,7 +139,6 @@ sub-decoded into single-bit latches, and our addresses land exactly on that
 structure. That is real evidence; it is not a printed table. The circuit diagram
 would settle it and is a diagram, so OCR does not reach it.
 
-[ver]: https://github.com/emu198x/emu198x — `reference/by-system/tatung-einstein/verification.md` in the 198x reference library
 
 ## Timing & cycle-accuracy
 

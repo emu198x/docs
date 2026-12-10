@@ -27,8 +27,8 @@ video and AY/PPI components. The decoding and BASIC evidence do not qualify
 all T6950 timing, integrated-SSG differences or analogue colours. Printer
 peripherals and cassette media handling also remain incomplete.
 
-Primary source and wiring audit:
-[PU-37 manufacturer evidence](https://github.com/stevehill1981/198x/blob/main/reference/by-system/msx/sony-hb10p-pu37-decoding.md).
+Primary source and wiring audit: the PU-37 board decoding in the Sony *HB-10P / HB-10B Service Manual (AE, UK
+models)*, with the S3527 datasheet pin-function table.
 Original-ROM tests are `runtime-msx/tests/sony_hb10p_boot.rs`; captures and
 verification logs are retained with the
 [qualification evidence](../../plans/2026-11-03-board-qualification-evidence/).

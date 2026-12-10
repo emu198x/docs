@@ -39,8 +39,9 @@ docs/systems/sinclair/zx-spectrum/index.md   (the variants share one tree)
   status pages link down into it for depth; they do not duplicate it.
 - **`knowledge/decisions/`** holds binding architectural choices. Link to the
   relevant ones; don't restate them.
-- The umbrella reference library (`reference/`, `../../../../syntheses/`) is the
-  source of hardware truth. Cite it for facts.
+- Published primary sources (manuals, datasheets, schematics, period magazines)
+  are the source of hardware truth. Cite them by title, publisher or author, and
+  year; do not cite the project's unpublished reference notes.
 
 The division of labour: `knowledge/systems/` answers *"how does this chip behave?"*;
 these pages answer *"what is the state of our emulation of it, and what's

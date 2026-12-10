@@ -100,7 +100,7 @@ published and qualified; matching old profile strings alone are insufficient.
 Commodore schematic 320026 sheets 2/3 identifies assembly 320008 with 6540
 ROMs, 6550 SRAM and its 8 KiB population. Common logic sheet 320130 provides
 the two PIAs, VIA and IEEE drivers. Other original static-RAM assemblies
-remain distinct machines. See the [primary schematic and parts-list navigation](https://github.com/stevehill1981/198x/tree/main/reference/by-system/commodore-pet).
+remain distinct machines. See Commodore Business Machines, *Commodore PET main logic, schematic 320026, board assembly 320008*.
 
 This owner fits 8 KiB at 0000–1FFF, retains the last driven bus value in RAM
 holes, mirrors the 1 KiB display over 8000–8FFF, and decodes independent

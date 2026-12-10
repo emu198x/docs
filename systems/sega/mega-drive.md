@@ -66,10 +66,9 @@ The 68000 and Z80 derive their clocks at master ÷7 and master ÷15. Machine tim
 counts master clocks; native frame requests stop at the VDP's completed boundary,
 including when execution starts partway through a field.
 
-Sega's *Software Manual*, system I/O/version register at `$A10001` (printed page
-71, revision 02/20/92), specifies separate domestic/overseas and NTSC/PAL bits.
-Provenance: `reference/by-system/sega-megadrive/1990-sega-genesis-software-manual.txt`.
-This split separates the three combinations the engine already models.
+Sega's *Genesis Software Manual* (Sega, 1989 copyright), system I/O/version
+register at `$A10001` (printed page 71, revision 02/20/92), specifies separate
+domestic/overseas and NTSC/PAL bits. This split separates the three combinations the engine already models.
 
 ## Crates and launch
 
