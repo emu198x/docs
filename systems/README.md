@@ -33,17 +33,18 @@ docs/systems/sinclair/zx-spectrum/index.md   (the variants share one tree)
 ## How this relates to the other knowledge layers
 
 - **These pages ship** (committed). They are the public, citable status ledger.
-- **`knowledge/systems/<…>`** is the *local* deep distillation (gitignored, schema
-  in `knowledge/SCHEMA.md`): how the hardware works, in detail, pressure-tested by
-  the code. It is "correct, not comprehensive" — it *removes* stale facts. These
-  status pages link down into it for depth; they do not duplicate it.
-- **`knowledge/decisions/`** holds binding architectural choices. Link to the
-  relevant ones; don't restate them.
+- **Each chip's own repository** holds how that chip works: its README lists
+  what the crate is checked against, its known bugs and where sources disagree,
+  and longer write-ups sit in its `notes/` folder. These status pages link to
+  it for depth; they do not duplicate it.
+- **The emulator's [`decisions/`](https://github.com/emu198x/emu198x/tree/main/decisions)**
+  holds binding architectural choices. Link to the relevant ones; don't restate
+  them.
 - Published primary sources (manuals, datasheets, schematics, period magazines)
   are the source of hardware truth. Cite them by title, publisher or author, and
   year; do not cite the project's unpublished reference notes.
 
-The division of labour: `knowledge/systems/` answers *"how does this chip behave?"*;
+The division of labour: a chip's repository answers *"how does this chip behave?"*;
 these pages answer *"what is the state of our emulation of it, and what's
 uncertain?"* The second is the thing that kept getting lost.
 
