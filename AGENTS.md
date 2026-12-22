@@ -19,6 +19,6 @@ Keep front-door docs focused on current operational truth. Historical reasoning 
 ## Ownership
 
 - Commit docs/status changes in this repo: `Emu198x/docs/`.
-- Commit emulator code and codebase-tied hardware distillation in `Emu198x/emu198x/`.
+- Commit emulator code in `Emu198x/emu198x/`.
 - Commit public website changes in `Emu198x/emu198x.github.io/`.
 - Keep local ROM/media files in `Emu198x/roms/` out of commits unless a dedicated repo/policy is created.
