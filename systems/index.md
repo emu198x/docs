@@ -45,8 +45,8 @@ the standalone internet-capability verdict.
 | [Atari 5200](atari/5200.md) | Pac-Man menu | beam GTIA + windowed DMA | mcp | No |
 | [Atari 7800](atari/7800.md) | Asteroids renders | zone-DMA | win+mcp | No |
 | [Acorn Atom](acorn/atom.md) | Prompt; types | relaxed (text VDG) | mcp | Marginal |
-| [Sinclair ZX81](sinclair/zx81.md) | Boot screen | relaxed (NMI/HALT) | mcp | Marginal |
-| [Sinclair ZX80](sinclair/zx80.md) | Boot (FAST only) | relaxed (FAST only) | mcp | No |
+| [Sinclair ZX81](sinclair/zx81.md) | BASIC; types; tape and hi-res | CPU-drawn display (NMI/HALT) | win+mcp | Marginal |
+| [Sinclair ZX80](sinclair/zx80.md) | BASIC; types; tape | CPU-drawn display | win+mcp | No |
 
 ## Code Like It's 198x curriculum
 
